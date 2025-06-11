@@ -36,7 +36,7 @@ export default function AboutSection() {
               </CardHeader>
               <CardContent className="font-body text-foreground/80 space-y-3 text-sm md:text-base">
                 <p>Paulista/PE enfrenta um quadro complexo de desafios interconectados:</p>
-                <ul className="list-none space-y-4 pl-1"> {/* Increased space-y for better separation */}
+                <ul className="list-none space-y-4 pl-1">
                   <li className="flex items-start">
                     <Sun className="inline-block mr-3 h-5 w-5 text-primary/70 flex-shrink-0 mt-1" />
                     <div>
@@ -117,10 +117,10 @@ export default function AboutSection() {
             <h3 className="font-headline text-3xl font-semibold text-primary mb-8">Galeria de Imagens de Campo</h3>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 {[
-                  { src: "https://placehold.co/400x400.png", alt: "Discussão comunitária sobre o projeto EstruturaVerde em Maranguape I.", hint: "community meeting", caption: "Engajamento comunitário em Maranguape I" },
-                  { src: "https://placehold.co/400x400.png", alt: "Mapeamento de área para arborização em Maranguape I, com foco em criar corredores verdes.", hint: "urban planning", caption: "Planejamento de arborização local" },
-                  { src: "https://placehold.co/400x400.png", alt: "Margens do Rio Paratibe antes da intervenção do projeto, evidenciando a necessidade de naturalização.", hint: "river bank", caption: "Rio Paratibe: diagnóstico inicial" },
-                  { src: "https://placehold.co/400x400.png", alt: "Telhado de escola local com potencial para instalação de painéis solares e horta comunitária.", hint: "school rooftop", caption: "Potencial para energia solar e hortas" }
+                  { src: "https://i.ibb.co/q3pJK3Vk/Engajamento-comunit-rio-em-Maranguape-I.jpg", alt: "Discussão comunitária sobre o projeto EstruturaVerde em Maranguape I.", hint: "community meeting", caption: "Engajamento comunitário em Maranguape I" },
+                  { src: "https://i.ibb.co/F4xLm72g/Planejamento-de-arboriza-o-local.jpg", alt: "Mapeamento de área para arborização em Maranguape I, com foco em criar corredores verdes.", hint: "urban planning", caption: "Planejamento de arborização local" },
+                  { src: "https://i.ibb.co/CKy8mSsV/Rio-Paratibe-diagn-stico-inicial.jpg", alt: "Margens do Rio Paratibe antes da intervenção do projeto, evidenciando a necessidade de naturalização.", hint: "river bank", caption: "Rio Paratibe: diagnóstico inicial" },
+                  { src: "https://i.ibb.co/21Ph8cQ6/Potencial-para-energia-solar-e-hortas.jpg", alt: "Telhado de escola local com potencial para instalação de painéis solares e horta comunitária.", hint: "school rooftop", caption: "Potencial para energia solar e hortas" }
                 ].map((img, i) => (
                     <div key={i} className="rounded-lg overflow-hidden shadow-md aspect-square animate-fade-in group relative" style={{ animationDelay: `${i * 0.1 + 0.3}s` }}>
                         <Image 
