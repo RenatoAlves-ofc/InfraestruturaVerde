@@ -1,3 +1,4 @@
+
 import { Leaf } from 'lucide-react'; // Ícone mantido
 import Link from 'next/link';
 
