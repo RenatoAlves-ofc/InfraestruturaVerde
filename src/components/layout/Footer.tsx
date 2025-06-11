@@ -15,9 +15,10 @@ export default function Footer() {
     'Letícia Maria',
     'Letícia Santana',
     'Luckas Alexandre',
+    'Matheus Henrique',
     'Renato Alves',
     'Suzanny Moura',
-  ];
+  ].sort();
 
   return (
     <footer className="bg-secondary text-secondary-foreground py-12">
