@@ -1,5 +1,5 @@
 
-import { Leaf } from 'lucide-react'; // Ícone mantido
+import { Leaf } from 'lucide-react';
 import Link from 'next/link';
 
 export default function GrantProposalSection() {
@@ -12,54 +12,63 @@ export default function GrantProposalSection() {
             EstruturaVerde: Nosso Compromisso em Ação
           </h2>
           <p className="font-body text-lg text-foreground/80 max-w-3xl mx-auto">
-            O Projeto EstruturaVerde é um convite à transformação. Acreditamos no poder da natureza e da comunidade para construir um futuro mais verde, justo e resiliente para Paulista/PE. Juntos, podemos combater as ilhas de calor, revitalizar o Rio Paratibe e democratizar o acesso à energia limpa.
+            O EstruturaVerde é um chamado à ação. Acreditamos na sinergia entre natureza e comunidade para forjar um futuro mais verde, justo e resiliente para Paulista/PE. Juntos, vamos combater as ilhas de calor, revitalizar o Rio Paratibe e democratizar o acesso à energia limpa.
           </p>
         </div>
         <div className="max-w-4xl mx-auto bg-card p-6 sm:p-8 rounded-xl shadow-xl text-left">
           <h3 className="font-headline text-3xl text-primary mb-6 text-center">Nosso Plano Integral para um Futuro Sustentável</h3>
 
-          <p className="font-body text-foreground/80 mb-6">
-            O EstruturaVerde é um projeto multifacetado que visa revitalizar áreas urbanas chave em Paulista-PE, enfrentando desafios ambientais e sociais com soluções inovadoras e baseadas na natureza. Nossa abordagem é holística, integrando três eixos principais de atuação:
+          <p className="font-body text-foreground/80 mb-8">
+            O EstruturaVerde é uma iniciativa multifacetada, desenhada para revitalizar áreas urbanas cruciais de Paulista-PE. Enfrentamos desafios ambientais e sociais com soluções inovadoras, baseadas na natureza e cocriadas com a comunidade. Nossa abordagem é holística, integrando três eixos de atuação principais:
           </p>
 
-          <div className="space-y-8">
+          <div className="space-y-10">
             <div>
-              <h4 className="font-headline text-2xl text-primary mb-2 border-b border-primary/30 pb-2">1. Combate às Ilhas de Calor Urbanas</h4>
+              <h4 className="font-headline text-2xl text-primary mb-3 border-b border-primary/30 pb-2">1. Combate Estratégico às Ilhas de Calor Urbanas</h4>
               <p className="font-body text-foreground/80 mt-3">
-                Em Maranguape I, combatemos o superaquecimento com a implementação estratégica de corredores verdes, telhados ecológicos em edificações chave, uso de pavimentação permeável para melhor gestão da água e conforto térmico, e um programa robusto de arborização com espécies nativas. Essas ações integradas visam não apenas reduzir a temperatura local, mas também melhorar significativamente a qualidade do ar, aumentar a biodiversidade urbana e criar espaços públicos mais agradáveis e saudáveis para toda a comunidade.
+                Em Maranguape I, nossa ação foca em reverter o superaquecimento através de corredores verdes, telhados ecológicos em edifícios públicos, pavimentação permeável para melhor gestão hídrica e conforto térmico, além de um robusto programa de arborização com espécies nativas. Estas intervenções visam reduzir a temperatura, purificar o ar, aumentar a biodiversidade e criar espaços públicos mais saudáveis e convidativos.
               </p>
             </div>
 
             <div>
-              <h4 className="font-headline text-2xl text-primary mb-2 border-b border-primary/30 pb-2">2. Naturalização do Rio Paratibe</h4>
+              <h4 className="font-headline text-2xl text-primary mb-3 border-b border-primary/30 pb-2">2. Revitalização e Naturalização do Rio Paratibe</h4>
               <p className="font-body text-foreground/80 mt-3">
-                Nosso foco é revitalizar o Rio Paratibe, restaurando sua saúde ecológica e reintegrando-o à vida urbana. Isso inclui a revegetação de suas margens com mata ciliar nativa, a descanalização parcial de trechos críticos para restaurar seus meandros naturais, e a implementação de sistemas de tratamento natural da água, como wetlands construídas. O objetivo é transformar o rio de uma área degradada em um corredor ecológico vibrante, um espaço de convívio e lazer para a comunidade, além de aumentar a resiliência contra enchentes.
+                Nosso objetivo é devolver a vida ao Rio Paratibe, restaurando sua ecologia e reintegrando-o ao tecido urbano. As ações incluem o replantio de mata ciliar nativa, a descanalização cuidadosa de trechos para restaurar meandros naturais, e a implementação de wetlands construídas para tratamento biológico da água. Transformaremos o rio de uma área degradada em um corredor ecológico vibrante, promovendo lazer, convívio e resiliência a eventos climáticos.
               </p>
             </div>
 
             <div>
-              <h4 className="font-headline text-2xl text-primary mb-2 border-b border-primary/30 pb-2">3. Democratização da Energia Limpa e Acesso Justo</h4>
+              <h4 className="font-headline text-2xl text-primary mb-3 border-b border-primary/30 pb-2">3. Democratização da Energia Limpa e Justiça Energética</h4>
               <p className="font-body text-foreground/80 mt-3">
-                Promovemos a justiça energética através da instalação de miniusinas solares comunitárias, beneficiando diretamente famílias de baixa renda, e de extensos programas de educação para eficiência energética. Incentivamos também a formação de cooperativas locais para a gestão e manutenção desses sistemas. Buscamos reduzir a pobreza energética, garantir que todos tenham acesso a energia limpa e acessível, e fortalecer a autonomia econômica e a sustentabilidade das comunidades envolvidas.
+                Promovemos a justiça energética com a instalação de miniusinas solares comunitárias, beneficiando diretamente famílias vulneráveis, e através de programas de educação para o consumo consciente de energia. Incentivamos a formação de cooperativas locais para gestão e manutenção dos sistemas, visando reduzir a pobreza energética, garantir acesso universal à energia limpa e fortalecer a autonomia econômica das comunidades.
               </p>
             </div>
           </div>
 
-          <div className="mt-12 pt-8 border-t border-border">
-            <h4 className="font-headline text-2xl text-primary mb-4 text-center">Pilares Transversais do Projeto</h4>
-            <ul className="font-body text-foreground/80 space-y-3 text-sm">
-              <li><strong>Engajamento Comunitário Ativo:</strong> Todas as nossas iniciativas são cocriadas com a participação ativa da comunidade local. Realizamos oficinas, consultas públicas e mutirões, assegurando que as soluções propostas atendam às necessidades reais e fomentem um forte sentimento de pertencimento e apropriação do projeto.</li>
-              <li><strong>Educação Ambiental Transformadora:</strong> A educação é um componente central, permeando todos os eixos. Desenvolvemos programas para escolas, líderes comunitários e o público em geral, capacitando-os como multiplicadores de conhecimento e agentes da mudança sustentável em seus territórios.</li>
-              <li><strong>Visualização e Interatividade Inovadoras:</strong> Utilizamos nossa <Link href="/#exploration" className="text-accent hover:underline font-semibold">maquete 3D interativa</Link> como uma ferramenta poderosa para que a comunidade e parceiros possam explorar, visualizar e compreender o impacto prático e estético das intervenções propostas, facilitando o diálogo e o alinhamento de expectativas.</li>
-              <li><strong>Viabilidade e Sustentabilidade de Longo Prazo:</strong> Cada eixo é meticulosamente planejado com foco na sustentabilidade financeira, técnica e social. Buscamos parcerias estratégicas, utilizamos soluções de baixo custo e alto impacto, e promovemos modelos de gestão que garantam a manutenção e a evolução contínua do projeto ao longo do tempo.</li>
+          <div className="mt-12 pt-10 border-t border-border">
+            <h4 className="font-headline text-2xl text-primary mb-6 text-center">Nossos Pilares Transversais</h4>
+            <ul className="font-body text-foreground/80 space-y-5 text-sm">
+              <li>
+                <strong>Engajamento Comunitário Ativo:</strong> Todas as iniciativas são cocriadas e implementadas com a participação ativa da comunidade. Oficinas, consultas e mutirões garantem que as soluções atendam às necessidades reais e fomentem o pertencimento.
+              </li>
+              <li>
+                <strong>Educação Ambiental Transformadora:</strong> A educação permeia todos os eixos. Desenvolvemos programas para escolas e o público em geral, capacitando cidadãos como agentes da mudança sustentável.
+              </li>
+              <li>
+                <strong>Visualização e Interatividade Inovadoras:</strong> Nossa <Link href="/#exploration" className="text-accent hover:underline font-semibold">maquete 3D interativa</Link> é uma ferramenta chave para que todos possam explorar e compreender o impacto das intervenções, facilitando o diálogo e o alinhamento de visões.
+              </li>
+              <li>
+                <strong>Viabilidade e Sustentabilidade de Longo Prazo:</strong> Cada eixo é planejado com foco na sustentabilidade financeira, técnica e social. Buscamos parcerias, soluções de baixo custo e alto impacto, e modelos de gestão que assegurem a perenidade do projeto.
+              </li>
             </ul>
           </div>
 
-          <p className="font-body text-foreground/80 mt-10 text-center italic">
-            O EstruturaVerde é mais que um projeto; é um movimento pela regeneração urbana e social. Convidamos você a explorar cada um de nossos eixos em detalhe e a se inspirar para construir, junto conosco, um futuro mais verde e justo para Paulista.
+          <p className="font-body text-foreground/80 mt-12 text-center italic">
+            O EstruturaVerde é mais que um projeto; é um movimento pela regeneração urbana e social. Convidamos você a explorar cada eixo em detalhe e a se juntar a nós na construção de um futuro mais verde, justo e próspero para Paulista.
           </p>
         </div>
       </div>
     </section>
   );
 }
+
