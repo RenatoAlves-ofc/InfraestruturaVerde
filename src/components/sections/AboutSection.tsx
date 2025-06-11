@@ -10,12 +10,16 @@ export default function AboutSection() {
             Sobre o Projeto Estrutura Verde
           </h2>
           <p className="font-body text-lg text-foreground/80 max-w-3xl mx-auto">
-            O Estrutura Verde é uma iniciativa transformadora focada na sustentabilidade urbana e bem-estar comunitário em Maranguape I, Janga e nas margens do Rio Paratibe. Atuamos em três frentes interconectadas para construir um futuro mais resiliente e equitativo.
+            O Estrutura Verde é uma iniciativa transformadora focada na sustentabilidade urbana e bem-estar comunitário. Em Paulista/PE, enfrentamos desafios como o aumento das ilhas de calor, a degradação do Rio Paratibe e a desigualdade no acesso à energia. Nossa atuação se concentra em Maranguape I, Janga e nas margens do Rio Paratibe, buscando construir um futuro mais resiliente e equitativo.
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="animate-fade-in">
+            <h3 className="font-headline text-2xl font-semibold text-primary mb-3">Entendendo o Cenário</h3>
+            <p className="font-body mb-4 text-foreground/80">
+              As causas desses problemas são complexas e interligadas, incluindo a urbanização densa com poucas áreas verdes, a progressiva ausência de vegetação que agrava o calor, a canalização de trechos do rio que prejudica seu ecossistema, e o alto custo da energia que afeta desproporcionalmente as comunidades. O Estrutura Verde surge para endereçar essas questões de forma integrada.
+            </p>
             <h3 className="font-headline text-2xl font-semibold text-primary mb-3">Nossa Missão</h3>
             <p className="font-body mb-4 text-foreground/80">
               Promover a resiliência ambiental e social através da arborização, naturalização de corpos hídricos e democratização da energia limpa, combatendo as ilhas de calor e a pobreza energética.
