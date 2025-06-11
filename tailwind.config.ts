@@ -91,12 +91,16 @@ export default {
         fadeIn: {
           '0%': { opacity: '0', transform: 'translateY(10px)' },
           '100%': { opacity: '1', transform: 'translateY(0)' },
-        }
+        },
+        // Keyframes for pulse are defined in globals.css
+        // but animation definitions are here
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
         'fade-in': 'fadeIn 0.5s ease-out forwards',
+        'pulse-primary-shadow': 'pulse-primary-shadow 1.5s infinite',
+        'pulse-accent-shadow': 'pulse-accent-shadow 1.5s infinite',
       },
     },
   },
