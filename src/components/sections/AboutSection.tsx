@@ -18,7 +18,7 @@ export default function AboutSection() {
           <div className="animate-fade-in">
             <h3 className="font-headline text-2xl font-semibold text-primary mb-3">Entendendo o Cenário</h3>
             <p className="font-body mb-4 text-foreground/80">
-              As causas desses problemas são complexas e interligadas, incluindo a urbanização densa com poucas áreas verdes, a progressiva ausência de vegetação que agrava o calor, a canalização de trechos do rio que prejudica seu ecossistema, e o alto custo da energia que afeta desproporcionalmente as comunidades. O Estrutura Verde surge para endereçar essas questões de forma integrada.
+              Paulista/PE apresenta um aumento preocupante das ilhas de calor, a contínua degradação do Rio Paratibe e uma notável desigualdade no acesso à energia limpa e acessível. As causas desses problemas são complexas e interligadas, incluindo a urbanização densa com poucas áreas verdes, a progressiva ausência de vegetação que agrava o calor, a canalização de trechos do rio que prejudica seu ecossistema, e o alto custo da energia que afeta desproporcionalmente as comunidades. O Estrutura Verde surge para endereçar essas questões de forma integrada.
             </p>
             <h3 className="font-headline text-2xl font-semibold text-primary mb-3">Nossa Missão</h3>
             <p className="font-body mb-4 text-foreground/80">
@@ -40,7 +40,10 @@ export default function AboutSection() {
             />
             <div className="p-4 bg-secondary text-secondary-foreground flex items-center justify-center text-sm">
               <MapPin size={18} className="mr-2 text-primary" />
-              <span>Áreas de atuação: Maranguape I, Janga e Rio Paratibe</span>
+              <div className="text-left">
+                <p className="font-semibold">Áreas de atuação:</p>
+                <p>Maranguape I, Janga e Rio Paratibe</p>
+              </div>
             </div>
           </div>
         </div>
