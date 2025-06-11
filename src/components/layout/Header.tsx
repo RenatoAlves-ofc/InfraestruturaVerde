@@ -28,15 +28,15 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 max-w-screen-2xl items-center justify-between">
-        <Link href="/" className="flex items-center space-x-2">
+        <Link href="/" className="flex items-center space-x-3"> {/* Aumentado space-x-2 para space-x-3 */}
           <Leaf className="h-8 w-8 text-primary" />
           <span className="font-headline text-2xl font-bold text-primary">EstruturaVerde</span>
         </Link>
-        <nav className="hidden md:flex items-center space-x-6 text-sm font-medium">
+        <nav className="hidden md:flex items-center space-x-8 text-sm font-medium"> {/* Aumentado space-x-6 para space-x-8 */}
           {navItems.map((item) =>
             item.isDropdown && item.subItems ? (
               <DropdownMenu key={item.label}>
-                <DropdownMenuTrigger className="flex items-center text-foreground/80 transition-colors hover:text-foreground focus:outline-none">
+                <DropdownMenuTrigger className="flex items-center text-foreground/80 transition-colors hover:text-foreground focus:outline-none py-2 px-1"> {/* Adicionado py-2 px-1 */}
                   {item.label}
                   <ChevronDown className="ml-1 h-4 w-4" />
                 </DropdownMenuTrigger>
@@ -52,7 +52,7 @@ export default function Header() {
               <Link
                 key={item.label}
                 href={item.href || '#'}
-                className="text-foreground/80 transition-colors hover:text-foreground"
+                className="text-foreground/80 transition-colors hover:text-foreground py-2 px-1" /* Adicionado py-2 px-1 */
               >
                 {item.label}
               </Link>
