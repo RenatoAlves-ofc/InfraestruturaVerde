@@ -1,3 +1,4 @@
+
 'use client';
 
 import Header from '@/components/layout/Header';
@@ -35,7 +36,7 @@ const chartData = viabilityData.map(item => ({
 const chartConfig = {
   custo: {
     label: "Custo Estimado (R$)",
-    color: "hsl(var(--chart-2))", // Using a different chart color for variety
+    color: "hsl(var(--chart-2))",
   },
 } satisfies ChartConfig;
 
@@ -43,15 +44,15 @@ export default function ParatibeRiverPage() {
   return (
     <>
       <Header />
-      <main className="container mx-auto px-4 py-16 min-h-screen">
-        <h1 className="font-headline text-4xl lg:text-5xl text-primary mb-10 text-center">
+      <main className="container mx-auto px-4 py-12 md:py-16 min-h-screen animate-fade-in">
+        <h1 className="font-headline text-3xl sm:text-4xl lg:text-5xl text-primary mb-8 md:mb-10 text-center">
           Eixo 2: Naturalização do Rio Paratibe
         </h1>
         <div className="space-y-12 font-body text-foreground/80 max-w-4xl mx-auto">
 
           <Card>
             <CardHeader>
-              <CardTitle className="font-headline text-2xl text-primary">Missão</CardTitle>
+              <CardTitle className="font-headline text-xl md:text-2xl text-primary">Missão</CardTitle>
             </CardHeader>
             <CardContent>
               <p>Requalificar o Rio Paratibe como um elo de integração urbana, ecológica e comunitária, transformando áreas degradadas em zonas vivas de convívio e regeneração hídrica.</p>
@@ -59,10 +60,10 @@ export default function ParatibeRiverPage() {
           </Card>
 
           <section>
-            <h2 className="font-headline text-3xl text-primary mb-6">1. Diagnóstico do Rio Paratibe – Realidade Atual</h2>
+            <h2 className="font-headline text-2xl md:text-3xl text-primary mb-5 md:mb-6">1. Diagnóstico do Rio Paratibe – Realidade Atual</h2>
             <div className="space-y-4">
               <div>
-                <h3 className="font-semibold text-xl text-primary/90 mb-2">Situação:</h3>
+                <h3 className="font-semibold text-lg md:text-xl text-primary/90 mb-2">Situação:</h3>
                 <ul className="list-disc list-inside ml-4 space-y-1">
                   <li>O Rio Paratibe corta áreas urbanas de Paulista, como Maranguape I, com forte impacto da ocupação desordenada e despejo de resíduos sólidos e esgoto in natura.</li>
                   <li>Águas poluídas, margens canalizadas ou assoreadas.</li>
@@ -71,7 +72,7 @@ export default function ParatibeRiverPage() {
                 </ul>
               </div>
               <div>
-                <h3 className="font-semibold text-xl text-primary/90 mb-2">Problemas estruturais principais:</h3>
+                <h3 className="font-semibold text-lg md:text-xl text-primary/90 mb-2">Problemas estruturais principais:</h3>
                 <ul className="list-disc list-inside ml-4 space-y-1">
                   <li>Canalização excessiva que acelera a água → provoca erosão e assoreamento.</li>
                   <li>Falta de mata ciliar → margens instáveis e poluição visível.</li>
@@ -83,7 +84,7 @@ export default function ParatibeRiverPage() {
           </section>
 
           <section>
-            <h2 className="font-headline text-3xl text-primary mb-6">2. A Proposta de Naturalização – O que significa?</h2>
+            <h2 className="font-headline text-2xl md:text-3xl text-primary mb-5 md:mb-6">2. A Proposta de Naturalização – O que significa?</h2>
             <p>Naturalizar não é só “despoluir” ou “embelezar”. É reintegrar o rio à cidade como elemento vivo, restaurando:</p>
             <ul className="list-disc list-inside ml-4 space-y-1 mt-2">
               <li>Sua morfologia natural (curvas, vegetação, margem).</li>
@@ -93,39 +94,39 @@ export default function ParatibeRiverPage() {
           </section>
 
           <section>
-            <h2 className="font-headline text-3xl text-primary mb-6">3. Estratégias de Requalificação – Etapas e Soluções</h2>
+            <h2 className="font-headline text-2xl md:text-3xl text-primary mb-5 md:mb-6">3. Estratégias de Requalificação – Etapas e Soluções</h2>
             <div className="space-y-6">
               <div>
-                <h3 className="font-semibold text-xl text-primary/90 mb-2">a) Revegetação das Margens com Mata Ciliar</h3>
+                <h3 className="font-semibold text-lg md:text-xl text-primary/90 mb-2">a) Revegetação das Margens com Mata Ciliar</h3>
                 <p className="mb-1"><strong>Objetivo:</strong> Estabilizar o solo, filtrar poluentes, sombreamento e retorno da fauna.</p>
                 <p className="mb-1"><strong>Plantas indicadas (nativas da zona da mata atlântica):</strong> Ingá, Embaúba, Ipê-amarelo, Murici, Açaí nativo.</p>
                 <p><strong>Método:</strong> Plantio em faixas de 10 metros a partir do leito do rio, com proteção contra pisoteio e descarte de lixo. Mutirões comunitários + parcerias com ONGs ou empresas para doação de mudas.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-xl text-primary/90 mb-2">b) Descanalização Parcial (quando viável)</h3>
+                <h3 className="font-semibold text-lg md:text-xl text-primary/90 mb-2">b) Descanalização Parcial (quando viável)</h3>
                 <p className="mb-1"><strong>O que é?</strong> Remover trechos de canal de concreto para permitir que o rio volte a “meandrar” (formar curvas naturais), diminuindo a velocidade e aumentando a infiltração.</p>
                 <p className="mb-1"><strong>Quando aplicar:</strong> Em áreas onde há espaço lateral para alargar o leito; em zonas não densamente ocupadas.</p>
                 <p><strong>Benefícios:</strong> Menos erosão, menos enchente, mais biodiversidade. Criação de microzonas úmidas que funcionam como filtros naturais.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-xl text-primary/90 mb-2">c) Tratamento Natural da Água (Wetlands Construídas)</h3>
+                <h3 className="font-semibold text-lg md:text-xl text-primary/90 mb-2">c) Tratamento Natural da Água (Wetlands Construídas)</h3>
                 <p className="mb-1"><strong>O que são:</strong> Jardins filtrantes que purificam água com plantas aquáticas, como papiro e aguapé.</p>
                 <p className="mb-1"><strong>Instalação:</strong> Pequenas áreas ao lado do rio onde a água passa por tanques com substratos e vegetação. Custo baixo e manutenção comunitária.</p>
                 <p><strong>Aplicação piloto:</strong> Área da confluência com o canal do Janga (espaço visível, educativo e replicável).</p>
               </div>
               <div>
-                <h3 className="font-semibold text-xl text-primary/90 mb-2">d) Criação de Parques Lineares Integrados</h3>
+                <h3 className="font-semibold text-lg md:text-xl text-primary/90 mb-2">d) Criação de Parques Lineares Integrados</h3>
                 <p className="mb-1"><strong>Conceito:</strong> Faixas verdes ao longo do rio, com trilhas, bancos, ciclovias e áreas de lazer.</p>
                 <p className="mb-1"><strong>Vantagens:</strong> Integração social; educação ambiental na prática; incentivo ao turismo local; redução de riscos (área de contenção em enchentes).</p>
                 <p><strong>Exemplo prático:</strong> “Parque do Paratibe” com zonas de convivência, pontos de observação da fauna, painéis históricos e hortas urbanas coletivas.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-xl text-primary/90 mb-2">e) Gestão de Resíduos nas Comunidades Riberinhas</h3>
+                <h3 className="font-semibold text-lg md:text-xl text-primary/90 mb-2">e) Gestão de Resíduos nas Comunidades Riberinhas</h3>
                 <p className="mb-1"><strong>Meta:</strong> Reduzir o lixo no leito e entorno do rio, com campanhas integradas.</p>
                 <p><strong>Ações-chave:</strong> Pontos de coleta seletiva próximos às margens; ecopontos itinerantes; oficinas de reciclagem; educação ambiental “Amigos do Rio”.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-xl text-primary/90 mb-2">f) Mapeamento Participativo e “Geografia Afetiva”</h3>
+                <h3 className="font-semibold text-lg md:text-xl text-primary/90 mb-2">f) Mapeamento Participativo e “Geografia Afetiva”</h3>
                 <p className="mb-1"><strong>Envolver a comunidade no reconhecimento do valor histórico e emocional do rio.</strong></p>
                 <p><strong>Métodos:</strong> Oficinas de mapeamento de memórias; criação de murais, vídeos e exposições; incentivo ao grafite ecológico.</p>
               </div>
@@ -133,31 +134,31 @@ export default function ParatibeRiverPage() {
           </section>
 
           <section>
-            <h2 className="font-headline text-3xl text-primary mb-6">4. Viabilidade Sustentável</h2>
+            <h2 className="font-headline text-2xl md:text-3xl text-primary mb-5 md:mb-6">4. Viabilidade Sustentável</h2>
             <div className="space-y-4">
                 <div>
-                    <h4 className="font-semibold text-lg text-primary/80 mb-1">1. Bosques de Matas Ciliares e Barreiras Verdes</h4>
+                    <h4 className="font-semibold text-md md:text-lg text-primary/80 mb-1">1. Bosques de Matas Ciliares e Barreiras Verdes</h4>
                     <p className="text-sm mb-1"><strong>O que é:</strong> Replantio de vegetação nativa nas margens do rio.</p>
                     <p className="text-sm mb-1"><strong>Custos estimados:</strong> Mudas (gratuitas), mão de obra voluntária, insumos (R$300–R$600/20m).</p>
                     <p className="text-sm mb-1"><strong>Fontes de recurso:</strong> ONGs, PSA, empresas ESG.</p>
                     <p className="text-sm"><strong>Retorno:</strong> Melhora da qualidade da água/solo, redução de enchentes, educação.</p>
                 </div>
                 <div>
-                    <h4 className="font-semibold text-lg text-primary/80 mb-1">2. Revitalização de Áreas de Várzea como Espaços Educativos e Lazer</h4>
+                    <h4 className="font-semibold text-md md:text-lg text-primary/80 mb-1">2. Revitalização de Áreas de Várzea como Espaços Educativos e Lazer</h4>
                     <p className="text-sm mb-1"><strong>O que é:</strong> Transformar áreas degradadas em trilhas, praças, hortas.</p>
                     <p className="text-sm mb-1"><strong>Custos estimados:</strong> Limpeza (R$500–R$1000), plantio/mobiliário (R$800–R$1500), sinalização (R$300–R$600).</p>
                     <p className="text-sm mb-1"><strong>Fontes de apoio:</strong> Secretarias, emendas parlamentares, comércio local.</p>
                     <p className="text-sm"><strong>Retorno:</strong> Valorização urbana, turismo, microempregos.</p>
                 </div>
                 <div>
-                    <h4 className="font-semibold text-lg text-primary/80 mb-1">3. Captação de Água da Chuva com Biofiltros Comunitários</h4>
+                    <h4 className="font-semibold text-md md:text-lg text-primary/80 mb-1">3. Captação de Água da Chuva com Biofiltros Comunitários</h4>
                     <p className="text-sm mb-1"><strong>O que é:</strong> Sistemas para captar, filtrar e reutilizar água da chuva.</p>
                     <p className="text-sm mb-1"><strong>Custos médios:</strong> Cisterna com filtro (R$600–R$900), calhas/encanamento (R$300–R$500).</p>
                     <p className="text-sm mb-1"><strong>Fontes de recursos:</strong> Projeto Cisternas (Gov. Federal), universidades, empresas de saneamento.</p>
                     <p className="text-sm"><strong>Retorno:</strong> Redução da pressão no lençol freático, economia de água, sensibilização.</p>
                 </div>
                 <div>
-                    <h4 className="font-semibold text-lg text-primary/80 mb-1">4. Campanhas de Educação e Monitoramento Comunitário da Qualidade da Água</h4>
+                    <h4 className="font-semibold text-md md:text-lg text-primary/80 mb-1">4. Campanhas de Educação e Monitoramento Comunitário da Qualidade da Água</h4>
                     <p className="text-sm mb-1"><strong>O que é:</strong> Oficinas, mutirões, testes de pH e turbidez.</p>
                     <p className="text-sm mb-1"><strong>Custos:</strong> Kits de medição (R$100–R$300), material gráfico (R$100–R$200), formação (gratuita c/ univ.).</p>
                     <p className="text-sm mb-1"><strong>Fontes:</strong> Extensão universitária, ONGs, feiras ambientais.</p>
@@ -165,7 +166,7 @@ export default function ParatibeRiverPage() {
                 </div>
                  <Card className="mt-6 bg-secondary">
                   <CardHeader>
-                    <CardTitle className="font-headline text-xl text-primary">Resumo da Viabilidade Financeira</CardTitle>
+                    <CardTitle className="font-headline text-lg md:text-xl text-primary">Resumo da Viabilidade Financeira</CardTitle>
                   </CardHeader>
                   <CardContent>
                     <ul className="list-disc list-inside space-y-1 text-sm">
@@ -188,7 +189,7 @@ export default function ParatibeRiverPage() {
           </section>
           
           <section>
-            <h2 className="font-headline text-3xl text-primary mb-6">Conclusão do Eixo 2</h2>
+            <h2 className="font-headline text-2xl md:text-3xl text-primary mb-5 md:mb-6">Conclusão do Eixo 2</h2>
             <p>Transformar o Rio Paratibe de barreira para elo. Ao devolver ao rio seu papel natural, estamos também regenerando o espaço urbano, a cultura local, e o clima e os ciclos hídricos. A naturalização, mesmo em trechos piloto, é possível com baixo investimento inicial e parcerias estratégicas, promovendo retorno ambiental e social de longo prazo.</p>
           </section>
 

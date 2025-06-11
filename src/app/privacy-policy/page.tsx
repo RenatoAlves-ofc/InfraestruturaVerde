@@ -1,3 +1,4 @@
+
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 
@@ -5,8 +6,8 @@ export default function PrivacyPolicyPage() {
   return (
     <>
       <Header />
-      <main className="container mx-auto px-4 py-16 min-h-screen">
-        <h1 className="font-headline text-4xl lg:text-5xl text-primary mb-10 text-center">Política de Privacidade</h1>
+      <main className="container mx-auto px-4 py-12 md:py-16 min-h-screen animate-fade-in">
+        <h1 className="font-headline text-3xl sm:text-4xl lg:text-5xl text-primary mb-8 md:mb-10 text-center">Política de Privacidade</h1>
         <div className="space-y-8 font-body text-foreground/80 max-w-3xl mx-auto">
 
           <section>
