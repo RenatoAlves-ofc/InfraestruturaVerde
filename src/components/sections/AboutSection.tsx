@@ -36,18 +36,33 @@ export default function AboutSection() {
               </CardHeader>
               <CardContent className="font-body text-foreground/80 space-y-3 text-sm md:text-base">
                 <p>Paulista/PE enfrenta um quadro complexo de desafios interconectados:</p>
-                <ul className="list-none space-y-2 pl-1">
+                <ul className="list-none space-y-4 pl-1"> {/* Increased space-y for better separation */}
                   <li className="flex items-start">
                     <Sun className="inline-block mr-3 h-5 w-5 text-primary/70 flex-shrink-0 mt-1" />
-                    <span><strong>Ilhas de Calor:</strong> Resultantes da urbanização densa e da escassez de áreas verdes.</span>
+                    <div>
+                      <strong>Ilhas de Calor:</strong>
+                      <span className="block text-foreground/70 text-xs md:text-sm mt-0.5">
+                        Resultantes da urbanização densa e da escassez de áreas verdes.
+                      </span>
+                    </div>
                   </li>
                   <li className="flex items-start">
                     <Droplet className="inline-block mr-3 h-5 w-5 text-primary/70 flex-shrink-0 mt-1" />
-                    <span><strong>Degradação Hídrica:</strong> O Rio Paratibe sofre com poluição e canalização excessiva.</span>
+                    <div>
+                      <strong>Degradação Hídrica:</strong>
+                      <span className="block text-foreground/70 text-xs md:text-sm mt-0.5">
+                        O Rio Paratibe sofre com poluição e canalização excessiva.
+                      </span>
+                    </div>
                   </li>
                   <li className="flex items-start">
                     <ZapOff className="inline-block mr-3 h-5 w-5 text-primary/70 flex-shrink-0 mt-1" />
-                    <span><strong>Injustiça Energética:</strong> Acesso desigual à energia limpa, com alto custo para comunidades vulneráveis.</span>
+                    <div>
+                      <strong>Injustiça Energética:</strong>
+                      <span className="block text-foreground/70 text-xs md:text-sm mt-0.5">
+                        Acesso desigual à energia limpa, com alto custo para comunidades vulneráveis.
+                      </span>
+                    </div>
                   </li>
                 </ul>
                 <p className="mt-4">
@@ -102,12 +117,12 @@ export default function AboutSection() {
             <h3 className="font-headline text-3xl font-semibold text-primary mb-8">Galeria de Imagens de Campo</h3>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 {[
-                  { src: "https://placehold.co/400x400.png", alt: "Discussão comunitária sobre o projeto EstruturaVerde", hint: "community meeting" },
-                  { src: "https://placehold.co/400x400.png", alt: "Mapeamento de área para arborização em Maranguape I", hint: "urban planning" },
-                  { src: "https://placehold.co/400x400.png", alt: "Margens do Rio Paratibe antes da intervenção do projeto", hint: "river bank" },
-                  { src: "https://placehold.co/400x400.png", alt: "Telhado de escola local com potencial para instalação de painéis solares", hint: "school rooftop" }
+                  { src: "https://placehold.co/400x400.png", alt: "Discussão comunitária sobre o projeto EstruturaVerde em Maranguape I.", hint: "community meeting", caption: "Engajamento comunitário em Maranguape I" },
+                  { src: "https://placehold.co/400x400.png", alt: "Mapeamento de área para arborização em Maranguape I, com foco em criar corredores verdes.", hint: "urban planning", caption: "Planejamento de arborização local" },
+                  { src: "https://placehold.co/400x400.png", alt: "Margens do Rio Paratibe antes da intervenção do projeto, evidenciando a necessidade de naturalização.", hint: "river bank", caption: "Rio Paratibe: diagnóstico inicial" },
+                  { src: "https://placehold.co/400x400.png", alt: "Telhado de escola local com potencial para instalação de painéis solares e horta comunitária.", hint: "school rooftop", caption: "Potencial para energia solar e hortas" }
                 ].map((img, i) => (
-                    <div key={i} className="rounded-lg overflow-hidden shadow-md aspect-square animate-fade-in group" style={{ animationDelay: `${i * 0.1 + 0.3}s` }}>
+                    <div key={i} className="rounded-lg overflow-hidden shadow-md aspect-square animate-fade-in group relative" style={{ animationDelay: `${i * 0.1 + 0.3}s` }}>
                         <Image 
                             src={img.src}
                             alt={img.alt}
@@ -116,6 +131,9 @@ export default function AboutSection() {
                             className="w-full h-full object-cover transform transition-transform duration-300 group-hover:scale-105"
                             data-ai-hint={img.hint}
                         />
+                        <div className="absolute bottom-0 left-0 right-0 bg-black/50 text-white p-2 text-xs opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            {img.caption}
+                        </div>
                     </div>
                 ))}
             </div>
