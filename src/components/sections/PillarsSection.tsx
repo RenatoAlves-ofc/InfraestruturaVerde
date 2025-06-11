@@ -1,3 +1,4 @@
+
 import PillarCard from '@/components/PillarCard';
 import { Trees, Waves, Zap } from 'lucide-react';
 
@@ -19,7 +20,7 @@ const pillarsData = [
     imageUrl: "https://placehold.co/400x300.png",
     imageAlt: "Rio sendo naturalizado",
     imageHint: "river restoration",
-    ctaText: "Baixar Relatório Técnico",
+    ctaText: "Saiba Mais",
     ctaHref: "/reports/rio-paratibe-tecnico.pdf", // Placeholder PDF link
   },
   {
@@ -29,7 +30,7 @@ const pillarsData = [
     imageUrl: "https://placehold.co/400x300.png",
     imageAlt: "Painéis solares em telhados",
     imageHint: "solar panels infographic",
-    ctaText: "Ver Projetos Solares",
+    ctaText: "Saiba Mais",
     ctaHref: "#", // Placeholder link
   },
 ];
