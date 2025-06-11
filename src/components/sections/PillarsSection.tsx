@@ -1,4 +1,3 @@
-
 import PillarCard from '@/components/PillarCard';
 import { Trees, Waves, Zap } from 'lucide-react';
 
@@ -13,19 +12,19 @@ const pillarsData = [
     ctaText: "Saiba Mais",
     ctaHref: "/pillars/heat-islands",
     viabilityTitle: "Viabilidade Sustentável",
-    viabilityDetails: "Fontes: ONGs, viveiros (arborização). Retorno: Menos gastos com energia/saúde."
+    viabilityDetails: "Apoio: ONGs, viveiros. Retorno: Redução de gastos com energia/saúde.",
   },
   {
     icon: Waves,
     title: "Naturalização do Rio Paratibe",
-    description: "Devolvemos a vida ao Rio Paratibe, restaurando suas margens com mata ciliar e criando um oásis ecológico para a natureza e um espaço de convívio para as pessoas.",
+    description: "Revitalizamos o Rio Paratibe, restaurando suas margens com mata ciliar e criando um oásis ecológico para a natureza e um espaço de convívio para as pessoas.",
     imageUrl: "https://i.ibb.co/WWWHp5VQ/Naturaliza-o-do-Rio-Paratibe.jpg",
     imageAlt: "Margens de rio com vegetação restaurada, representando a naturalização",
     imageHint: "river restoration",
     ctaText: "Saiba Mais",
     ctaHref: "/pillars/paratibe-river",
     viabilityTitle: "Viabilidade Sustentável",
-    viabilityDetails: "Fontes: ONGs, PSA (replantio). Retorno: Valorização urbana, potencial turístico."
+    viabilityDetails: "Apoio: ONGs, PSA. Retorno: Valorização urbana, potencial turístico.",
   },
   {
     icon: Zap,
@@ -37,7 +36,7 @@ const pillarsData = [
     ctaText: "Saiba Mais",
     ctaHref: "/pillars/clean-energy",
     viabilityTitle: "Viabilidade Sustentável",
-    viabilityDetails: "Fontes: Editais, fundos (miniusinas). Retorno: Redução de custos de energia, empregos."
+    viabilityDetails: "Apoio: Editais, fundos. Retorno: Redução de custos de energia, empregos.",
   },
 ];
 
@@ -50,7 +49,7 @@ export default function PillarsSection() {
             Sinergia para um Futuro Sustentável
           </h2>
           <p className="font-body text-lg text-foreground/80 max-w-3xl mx-auto">
-            Nossos três eixos, cocriados com a comunidade, atuam em sinergia. Cada avanço impulsiona os demais, tecendo uma rede de transformação socioambiental para Paulista. Explore os pilares e veja como essa visão integrada regenera nosso futuro.
+            Nossos eixos de atuação são interdependentes e se fortalecem mutuamente. Mais áreas verdes e um rio revitalizado melhoram o clima e a qualidade de vida, enquanto a energia solar acessível promove justiça social e econômica. Juntos, impulsionam uma transformação completa em Paulista. Explore cada pilar:
           </p>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">

@@ -20,33 +20,33 @@ export default function Footer() {
         <div>
           <Link href="/" className="flex items-center space-x-2 mb-4">
             <Leaf className="h-8 w-8 text-primary" />
-            <span className="font-headline text-2xl font-bold text-primary">EstruturaVerde</span>
+            <span className="font-headline text-2xl font-bold text-primary">VerdeConectar</span>
           </Link>
-          <p className="text-sm">Cuidar do presente é regenerar o futuro.</p>
+          <p className="text-sm font-body">Cuidar do presente é regenerar o futuro.</p>
           <div className="mt-3 space-y-1">
             <div>
-              <p className="text-sm font-semibold text-primary">Orientação:</p>
-              <p className="text-sm">Professora Beatriz Salgueiro</p>
+              <p className="text-sm font-semibold text-primary font-body">Orientação:</p>
+              <p className="text-sm font-body">Professora Beatriz Salgueiro</p>
             </div>
             <div className="mt-2">
-              <p className="text-sm font-semibold text-primary">Grupo:</p>
+              <p className="text-sm font-semibold text-primary font-body">Grupo:</p>
               {groupMembers.map((member) => (
-                <p key={member} className="text-sm">{member}</p>
+                <p key={member} className="text-sm font-body">{member}</p>
               ))}
             </div>
           </div>
         </div>
         <div>
           <h3 className="font-headline text-lg font-semibold mb-3 text-primary">Links Úteis</h3>
-          <ul className="space-y-2 text-sm">
+          <ul className="space-y-2 text-sm font-body">
             <li><Link href="/#about" className="hover:text-primary transition-colors">Sobre o Projeto</Link></li>
             <li><Link href="/#pillars" className="hover:text-primary transition-colors">Nossos Eixos</Link></li>
             <li><Link href="/privacy-policy" className="hover:text-primary transition-colors">Política de Privacidade</Link></li>
           </ul>
         </div>
       </div>
-      <div className="mt-8 border-t border-border pt-8 text-center text-sm">
-        <p>&copy; {new Date().getFullYear()} EstruturaVerde. Todos os direitos reservados.</p>
+      <div className="mt-8 border-t border-border pt-8 text-center text-sm font-body">
+        <p>&copy; {new Date().getFullYear()} VerdeConectar. Todos os direitos reservados.</p>
       </div>
     </footer>
   );

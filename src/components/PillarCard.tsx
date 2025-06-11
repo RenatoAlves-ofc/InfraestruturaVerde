@@ -33,7 +33,7 @@ export default function PillarCard({
   viabilityDetails,
 }: PillarCardProps) {
   return (
-    <Card className="flex flex-col h-full shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+    <Card className="group flex flex-col h-full shadow-lg hover:shadow-2xl transition-all duration-300 ease-in-out overflow-hidden hover:scale-[1.03]">
       <CardHeader className="pb-2">
         <div className="flex items-center mb-3">
           <Icon className="h-10 w-10 text-primary mr-3" />
@@ -46,6 +46,7 @@ export default function PillarCard({
             layout="fill"
             objectFit="cover"
             data-ai-hint={imageHint}
+            className="transform transition-transform duration-300 ease-in-out group-hover:scale-110"
           />
         </div>
       </CardHeader>

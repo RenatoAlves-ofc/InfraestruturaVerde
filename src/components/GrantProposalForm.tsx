@@ -40,7 +40,7 @@ export default function GrantProposalForm() {
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
     defaultValues: {
-      projectName: 'EstruturaVerde',
+      projectName: 'VerdeConectar',
       projectSummary: 'Iniciativa de sustentabilidade urbana focada em Maranguape I, Janga e Rio Paratibe, com eixos em ilhas de calor, naturalização de rios e energia solar.',
       projectGoals: 'Reduzir ilhas de calor, revitalizar o Rio Paratibe, democratizar acesso à energia solar, promover engajamento comunitário e educação ambiental.',
       targetAudience: 'Moradores de Maranguape I e Janga, estudantes, poder público local, ONGs ambientais, empresas com foco em ESG.',
@@ -83,11 +83,11 @@ export default function GrantProposalForm() {
               name="projectName"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Nome do Projeto</FormLabel>
+                  <FormLabel className="font-body">Nome do Projeto</FormLabel>
                   <FormControl>
-                    <Input placeholder="Ex: Revitalização Verde Urbana" {...field} />
+                    <Input placeholder="Ex: Revitalização Verde Urbana" {...field} className="font-body" />
                   </FormControl>
-                  <FormMessage />
+                  <FormMessage className="font-body"/>
                 </FormItem>
               )}
             />
@@ -96,11 +96,11 @@ export default function GrantProposalForm() {
               name="fundingAmount"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Valor do Financiamento (R$)</FormLabel>
+                  <FormLabel className="font-body">Valor do Financiamento (R$)</FormLabel>
                   <FormControl>
-                    <Input type="number" placeholder="Ex: 25000" {...field} />
+                    <Input type="number" placeholder="Ex: 25000" {...field} className="font-body"/>
                   </FormControl>
-                  <FormMessage />
+                  <FormMessage className="font-body"/>
                 </FormItem>
               )}
             />
@@ -111,11 +111,11 @@ export default function GrantProposalForm() {
             name="projectSummary"
             render={({ field }) => (
               <FormItem>
-                <FormLabel>Resumo do Projeto</FormLabel>
+                <FormLabel className="font-body">Resumo do Projeto</FormLabel>
                 <FormControl>
-                  <Textarea placeholder="Descreva brevemente o projeto..." {...field} rows={3} />
+                  <Textarea placeholder="Descreva brevemente o projeto..." {...field} rows={3} className="font-body"/>
                 </FormControl>
-                <FormMessage />
+                <FormMessage className="font-body"/>
               </FormItem>
             )}
           />
@@ -124,11 +124,11 @@ export default function GrantProposalForm() {
             name="projectGoals"
             render={({ field }) => (
               <FormItem>
-                <FormLabel>Metas do Projeto</FormLabel>
+                <FormLabel className="font-body">Metas do Projeto</FormLabel>
                 <FormControl>
-                  <Textarea placeholder="Liste as principais metas e objetivos..." {...field} rows={3} />
+                  <Textarea placeholder="Liste as principais metas e objetivos..." {...field} rows={3} className="font-body"/>
                 </FormControl>
-                <FormMessage />
+                <FormMessage className="font-body"/>
               </FormItem>
             )}
           />
@@ -137,11 +137,11 @@ export default function GrantProposalForm() {
             name="targetAudience"
             render={({ field }) => (
               <FormItem>
-                <FormLabel>Público-Alvo</FormLabel>
+                <FormLabel className="font-body">Público-Alvo</FormLabel>
                 <FormControl>
-                  <Input placeholder="Quem será beneficiado ou envolvido?" {...field} />
+                  <Input placeholder="Quem será beneficiado ou envolvido?" {...field} className="font-body"/>
                 </FormControl>
-                <FormMessage />
+                <FormMessage className="font-body"/>
               </FormItem>
             )}
           />
@@ -150,11 +150,11 @@ export default function GrantProposalForm() {
             name="visualElementsDescription"
             render={({ field }) => (
               <FormItem>
-                <FormLabel>Descrição dos Elementos Visuais</FormLabel>
+                <FormLabel className="font-body">Descrição dos Elementos Visuais</FormLabel>
                 <FormControl>
-                  <Textarea placeholder="Descreva os elementos visuais para incluir na proposta..." {...field} rows={3}/>
+                  <Textarea placeholder="Descreva os elementos visuais para incluir na proposta..." {...field} rows={3} className="font-body"/>
                 </FormControl>
-                <FormMessage />
+                <FormMessage className="font-body"/>
               </FormItem>
             )}
           />
@@ -163,24 +163,24 @@ export default function GrantProposalForm() {
             name="format"
             render={({ field }) => (
               <FormItem>
-                <FormLabel>Formato da Proposta</FormLabel>
+                <FormLabel className="font-body">Formato da Proposta</FormLabel>
                 <Select onValueChange={field.onChange} defaultValue={field.value}>
                   <FormControl>
-                    <SelectTrigger>
+                    <SelectTrigger className="font-body">
                       <SelectValue placeholder="Selecione o formato desejado" />
                     </SelectTrigger>
                   </FormControl>
-                  <SelectContent>
+                  <SelectContent className="font-body">
                     <SelectItem value="narrative">Narrativa</SelectItem>
                     <SelectItem value="bullet points">Tópicos (Bullet Points)</SelectItem>
                     <SelectItem value="executive summary">Resumo Executivo</SelectItem>
                   </SelectContent>
                 </Select>
-                <FormMessage />
+                <FormMessage className="font-body"/>
               </FormItem>
             )}
           />
-          <Button type="submit" disabled={isLoading} className="w-full md:w-auto bg-primary hover:bg-primary/90 text-primary-foreground">
+          <Button type="submit" disabled={isLoading} className="w-full md:w-auto bg-primary hover:bg-primary/90 text-primary-foreground font-body">
             {isLoading ? (
               <>
                 <Loader2 className="mr-2 h-4 w-4 animate-spin" />
@@ -197,7 +197,7 @@ export default function GrantProposalForm() {
         <Card className="mt-8">
           <CardHeader>
             <CardTitle className="font-headline text-2xl text-primary">Proposta Gerada</CardTitle>
-            <CardDescription>Revise e utilize a proposta abaixo como base para suas solicitações de financiamento.</CardDescription>
+            <CardDescription className="font-body">Revise e utilize a proposta abaixo como base para suas solicitações de financiamento.</CardDescription>
           </CardHeader>
           <CardContent>
             <Textarea readOnly value={generatedProposal} rows={15} className="font-body text-sm bg-muted/50" />

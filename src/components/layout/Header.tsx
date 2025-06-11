@@ -1,4 +1,3 @@
-
 'use client';
 
 import Link from 'next/link';
@@ -45,20 +44,20 @@ export default function Header() {
     navItems.map((item) =>
       item.isDropdown && item.subItems ? (
         <DropdownMenu key={item.label}>
-          <DropdownMenuTrigger className="flex items-center text-foreground/80 transition-colors hover:text-foreground focus:outline-none py-2 px-1 w-full md:w-auto justify-start">
+          <DropdownMenuTrigger className="flex items-center font-body text-foreground/80 transition-colors hover:text-foreground focus:outline-none py-2 px-1 w-full md:w-auto justify-start">
             {item.label}
             <ChevronDown className="ml-1 h-4 w-4" />
           </DropdownMenuTrigger>
           <DropdownMenuContent>
             {item.subItems.map((subItem) => (
-              <DropdownMenuItem key={subItem.label} asChild>
+              <DropdownMenuItem key={subItem.label} asChild className="font-body">
                 <Link href={subItem.href || '#'} target={subItem.target} onClick={() => isMobile && setIsMobileMenuOpen(false)}>{subItem.label}</Link>
               </DropdownMenuItem>
             ))}
           </DropdownMenuContent>
         </DropdownMenu>
       ) : (
-        <Button variant="ghost" asChild key={item.label} className="justify-start w-full md:w-auto px-1 text-foreground/80 hover:text-foreground">
+        <Button variant="ghost" asChild key={item.label} className="font-body justify-start w-full md:w-auto px-1 text-foreground/80 hover:text-foreground">
           <Link href={item.href || '#'} target={item.target} onClick={() => isMobile && setIsMobileMenuOpen(false)}>
             {item.label}
           </Link>
@@ -71,10 +70,10 @@ export default function Header() {
       <div className="container px-6 sm:px-8 flex h-16 max-w-screen-2xl items-center justify-between">
         <Link href="/" className="flex items-center space-x-3" onClick={() => setIsMobileMenuOpen(false)}>
           <Leaf className="h-8 w-8 text-primary" />
-          <span className="font-headline text-2xl font-bold text-primary">EstruturaVerde</span>
+          <span className="font-headline text-2xl font-bold text-primary">VerdeConectar</span>
         </Link>
         
-        <nav className="hidden md:flex items-center space-x-4 text-sm font-medium">
+        <nav className="hidden md:flex items-center space-x-4 text-sm">
           {renderNavLinks(false)}
         </nav>
 
@@ -90,7 +89,7 @@ export default function Header() {
               <div className="flex justify-between items-center mb-6">
                 <Link href="/" className="flex items-center space-x-2" onClick={() => setIsMobileMenuOpen(false)}>
                   <Leaf className="h-7 w-7 text-primary" />
-                  <span className="font-headline text-xl font-bold text-primary">EstruturaVerde</span>
+                  <span className="font-headline text-xl font-bold text-primary">VerdeConectar</span>
                 </Link>
                 <SheetClose asChild>
                    <Button variant="ghost" size="icon">

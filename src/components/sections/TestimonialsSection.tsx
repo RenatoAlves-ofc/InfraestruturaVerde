@@ -1,4 +1,3 @@
-
 import TestimonialCard from '@/components/TestimonialCard';
 import { Users } from 'lucide-react';
 
@@ -45,7 +44,7 @@ export default function TestimonialsSection() {
             Vozes da Comunidade e Especialistas
           </h2>
           <p className="font-body text-lg text-foreground/80 max-w-2xl mx-auto">
-            Veja como moradores, estudantes, professores e especialistas percebem o potencial transformador do EstruturaVerde.
+            Veja como moradores, estudantes, professores e especialistas percebem o potencial transformador do VerdeConectar.
           </p>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">

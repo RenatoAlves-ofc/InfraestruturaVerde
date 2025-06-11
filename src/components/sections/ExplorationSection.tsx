@@ -14,7 +14,7 @@ export default function ExplorationSection() {
           Explore Nossa Visão em 3D
         </h2>
         <p className="font-body text-lg text-foreground/80 max-w-3xl mx-auto mb-10">
-          Navegue por uma <strong>simulação conceitual em 3D</strong> e veja como as soluções do EstruturaVerde podem transformar Maranguape I, Janga e as margens do Rio Paratibe. Esta maquete virtual oferece uma representação artística do nosso plano.
+          Navegue por uma <strong>simulação conceitual em 3D</strong> e veja como as soluções do VerdeConectar podem transformar Maranguape I, Janga e as margens do Rio Paratibe. Esta maquete virtual oferece uma representação artística do nosso plano.
         </p>
 
         <Card className="max-w-2xl mx-auto mb-10 text-left shadow-lg">
@@ -37,7 +37,7 @@ export default function ExplorationSection() {
               </li>
               <li className="flex items-start">
                 <Globe className="h-5 w-5 text-primary mr-2 mt-1 flex-shrink-0" />
-                <span>Uma representação visual integrada do futuro sustentável que o EstruturaVerde almeja para as comunidades.</span>
+                <span>Uma representação visual integrada do futuro sustentável que o VerdeConectar almeja para as comunidades.</span>
               </li>
             </ul>
           </CardContent>
