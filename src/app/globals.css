@@ -12,95 +12,95 @@ body {
 
 @layer base {
   :root {
-    --background: 110 50% 94%; /* Light green #E9F5E7 */
-    --foreground: 240 10% 3.9%; /* Default dark text */
+    --background: 127 50% 94%; /* Verde-Claro Orgânico #E8F5E9 */
+    --foreground: 0 0% 20%; /* Cinza Puro #333333 */
 
-    --card: 0 0% 100%;
-    --card-foreground: 240 10% 3.9%;
+    --card: 0 0% 100%; /* Branco #FFFFFF */
+    --card-foreground: 0 0% 20%; /* Cinza Puro #333333 */
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%; /* Branco #FFFFFF */
+    --popover-foreground: 0 0% 20%; /* Cinza Puro #333333 */
 
-    --primary: 130 41% 35%; /* Forest green #347C3F */
-    --primary-foreground: 0 0% 98%; /* Light text for primary bg */
+    --primary: 120 39% 50%; /* Verde Folha #4CAF50 */
+    --primary-foreground: 0 0% 100%; /* Branco #FFFFFF */
 
-    --secondary: 120 30% 88%; /* A slightly darker shade of light green or a complementary neutral */
-    --secondary-foreground: 130 41% 25%; /* Darker green text for secondary bg */
+    --secondary: 207 98% 41%; /* Azul Água #0288D1 */
+    --secondary-foreground: 0 0% 100%; /* Branco #FFFFFF */
 
-    --muted: 110 30% 90%; /* Muted version of background */
-    --muted-foreground: 240 5% 45.1%;
+    --muted: 127 30% 92%; /* Tom suave de Verde-Claro Orgânico */
+    --muted-foreground: 0 0% 40%; /* Cinza médio */
 
-    --accent: 33 100% 47%; /* Yellow-Orange #F08700 */
-    --accent-foreground: 0 0% 9%; /* Dark text for accent bg */
+    --accent: 55 100% 61%; /* Amarelo Solar #FFEB3B */
+    --accent-foreground: 0 0% 13%; /* Cinza escuro/preto #212121 */
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 120 20% 80%; /* Border color derived from green palette */
-    --input: 120 20% 85%; /* Input background */
-    --ring: 130 41% 40%; /* Ring color related to primary */
+    --border: 127 30% 85%; /* Derivado do background */
+    --input: 127 30% 88%; /* Derivado do background */
+    --ring: 120 39% 55%; /* Variante do primário */
 
-    --radius: 0.5rem;
+    --radius: 0.75rem; /* Aumentado para botões mais arredondados */
 
-    --chart-1: 130 41% 35%;
-    --chart-2: 33 100% 47%;
-    --chart-3: 120 30% 60%;
-    --chart-4: 40 80% 60%;
-    --chart-5: 200 50% 50%;
+    --chart-1: hsl(var(--primary));
+    --chart-2: hsl(var(--accent));
+    --chart-3: hsl(var(--secondary));
+    --chart-4: 20 16% 81%; /* Terracota Suave #D7CCC8 */
+    --chart-5: 120 30% 70%; /* Outro tom de Verde */
 
     --sidebar-background: 0 0% 98%;
-    --sidebar-foreground: 240 5.3% 26.1%;
-    --sidebar-primary: 240 5.9% 10%;
-    --sidebar-primary-foreground: 0 0% 98%;
-    --sidebar-accent: 240 4.8% 95.9%;
-    --sidebar-accent-foreground: 240 5.9% 10%;
-    --sidebar-border: 220 13% 91%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-foreground: 0 0% 25%;
+    --sidebar-primary: hsl(var(--primary));
+    --sidebar-primary-foreground: hsl(var(--primary-foreground));
+    --sidebar-accent: 120 30% 90%;
+    --sidebar-accent-foreground: 120 39% 40%;
+    --sidebar-border: 0 0% 90%;
+    --sidebar-ring: hsl(var(--ring));
   }
 
   .dark {
-    --background: 130 15% 10%; /* Dark forest green */
-    --foreground: 110 30% 90%; /* Light green text */
+    --background: 0 0% 10%; /* Cinza quase preto #1A1A1A */
+    --foreground: 0 0% 90%; /* Cinza claro #E6E6E6 */
 
-    --card: 130 15% 12%;
-    --card-foreground: 110 30% 90%;
+    --card: 0 0% 13%; /* #212121 */
+    --card-foreground: 0 0% 90%; /* #E6E6E6 */
 
-    --popover: 130 15% 10%;
-    --popover-foreground: 110 30% 90%;
+    --popover: 0 0% 13%; /* #212121 */
+    --popover-foreground: 0 0% 90%; /* #E6E6E6 */
 
-    --primary: 130 41% 45%; /* Brighter Forest green for dark mode */
-    --primary-foreground: 0 0% 98%;
+    --primary: 120 39% 55%; /* Verde Folha mais brilhante #5CB85C */
+    --primary-foreground: 0 0% 10%; /* Texto escuro */
 
-    --secondary: 130 15% 20%;
-    --secondary-foreground: 110 30% 85%;
+    --secondary: 207 80% 50%; /* Azul Água mais brilhante #1E90FF */
+    --secondary-foreground: 0 0% 100%; /* Texto branco */
 
-    --muted: 130 15% 18%;
-    --muted-foreground: 110 20% 70%;
+    --muted: 0 0% 20%; /* #333333 */
+    --muted-foreground: 0 0% 65%; /* #A6A6A6 */
 
-    --accent: 33 100% 55%; /* Brighter Yellow-Orange for dark mode */
-    --accent-foreground: 0 0% 9%;
+    --accent: 55 100% 65%; /* Amarelo Solar mais brilhante #FFF066 */
+    --accent-foreground: 0 0% 10%; /* Texto escuro */
 
-    --destructive: 0 62.8% 30.6%;
+    --destructive: 0 70% 50%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 130 15% 25%;
-    --input: 130 15% 22%;
-    --ring: 33 100% 60%;
+    --border: 0 0% 25%; /* #404040 */
+    --input: 0 0% 22%; /* #383838 */
+    --ring: 120 39% 60%; /* Variante do primário mais brilhante */
     
-    --chart-1: 130 41% 45%;
-    --chart-2: 33 100% 55%;
-    --chart-3: 120 30% 50%;
-    --chart-4: 40 80% 50%;
-    --chart-5: 200 50% 40%;
+    --chart-1: hsl(var(--primary));
+    --chart-2: hsl(var(--accent));
+    --chart-3: hsl(var(--secondary));
+    --chart-4: 20 20% 60%; /* Terracota Suave escuro */
+    --chart-5: 120 30% 50%; /* Outro tom de Verde escuro */
 
-    --sidebar-background: 240 5.9% 10%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 224.3 76.3% 48%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 3.7% 15.9%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-background: 0 0% 12%;
+    --sidebar-foreground: 0 0% 85%;
+    --sidebar-primary: hsl(var(--primary));
+    --sidebar-primary-foreground: hsl(var(--primary-foreground));
+    --sidebar-accent: 120 20% 20%;
+    --sidebar-accent-foreground: 120 39% 70%;
+    --sidebar-border: 0 0% 20%;
+    --sidebar-ring: hsl(var(--ring));
   }
 }
 

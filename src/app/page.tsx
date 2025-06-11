@@ -14,8 +14,8 @@ export default function Home() {
       <main>
         <HeroSection />
         <AboutSection />
-        <PillarsSection />
         <ExplorationSection />
+        <PillarsSection />
         <TestimonialsSection />
         <GrantProposalSection />
       </main>
