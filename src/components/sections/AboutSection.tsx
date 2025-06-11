@@ -1,6 +1,7 @@
+
 import Image from 'next/image';
 import Link from 'next/link';
-import { MapPin, Target, Eye, AlertTriangle, Map, Users, Leaf } from 'lucide-react';
+import { MapPin, Target, Eye, AlertTriangle, Map, Users, Leaf, Sun, Droplet, ZapOff } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 export default function AboutSection() {
@@ -35,12 +36,21 @@ export default function AboutSection() {
               </CardHeader>
               <CardContent className="font-body text-foreground/80 space-y-3 text-sm md:text-base">
                 <p>Paulista/PE enfrenta um quadro complexo de desafios interconectados:</p>
-                <ul className="list-disc list-outside pl-5 space-y-1 marker:text-primary">
-                  <li><strong>Ilhas de Calor:</strong> Resultantes da urbanização densa e da escassez de áreas verdes.</li>
-                  <li><strong>Degradação Hídrica:</strong> O Rio Paratibe sofre com poluição e canalização excessiva.</li>
-                  <li><strong>Injustiça Energética:</strong> Acesso desigual à energia limpa, com alto custo para comunidades vulneráveis.</li>
+                <ul className="list-none space-y-2 pl-1">
+                  <li className="flex items-start">
+                    <Sun className="inline-block mr-3 h-5 w-5 text-primary/70 flex-shrink-0 mt-1" />
+                    <span><strong>Ilhas de Calor:</strong> Resultantes da urbanização densa e da escassez de áreas verdes.</span>
+                  </li>
+                  <li className="flex items-start">
+                    <Droplet className="inline-block mr-3 h-5 w-5 text-primary/70 flex-shrink-0 mt-1" />
+                    <span><strong>Degradação Hídrica:</strong> O Rio Paratibe sofre com poluição e canalização excessiva.</span>
+                  </li>
+                  <li className="flex items-start">
+                    <ZapOff className="inline-block mr-3 h-5 w-5 text-primary/70 flex-shrink-0 mt-1" />
+                    <span><strong>Injustiça Energética:</strong> Acesso desigual à energia limpa, com alto custo para comunidades vulneráveis.</span>
+                  </li>
                 </ul>
-                <p>
+                <p className="mt-4">
                   As causas incluem a falta de planejamento urbano integrado, ausência de vegetação que agrava o calor, manejo inadequado dos recursos hídricos e políticas energéticas que não priorizam a equidade. O EstruturaVerde surge como uma resposta integrada e comunitária a essas questões.
                 </p>
               </CardContent>
@@ -70,7 +80,7 @@ export default function AboutSection() {
             <div className="rounded-lg overflow-hidden shadow-xl">
               <Image
                 src="https://placehold.co/800x550.png" 
-                alt="Mapa da área de atuação do projeto em Paulista/PE"
+                alt="Mapa da área de atuação do projeto em Paulista/PE, destacando Maranguape I, Janga e Rio Paratibe"
                 width={800}
                 height={550}
                 className="w-full h-auto object-cover"
@@ -116,10 +126,10 @@ export default function AboutSection() {
             <h3 className="font-headline text-3xl font-semibold text-primary mb-8">Galeria de Imagens de Campo</h3>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 {[
-                  { src: "https://placehold.co/400x400.png", alt: "Discussão comunitária sobre o projeto", hint: "community meeting" },
-                  { src: "https://placehold.co/400x400.png", alt: "Mapeamento de área para arborização", hint: "urban planning" },
-                  { src: "https://placehold.co/400x400.png", alt: "Margens do Rio Paratibe antes da intervenção", hint: "river bank" },
-                  { src: "https://placehold.co/400x400.png", alt: "Telhado de escola local com potencial para painéis solares", hint: "school rooftop" }
+                  { src: "https://placehold.co/400x400.png", alt: "Discussão comunitária sobre o projeto EstruturaVerde", hint: "community meeting" },
+                  { src: "https://placehold.co/400x400.png", alt: "Mapeamento de área para arborização em Maranguape I", hint: "urban planning" },
+                  { src: "https://placehold.co/400x400.png", alt: "Margens do Rio Paratibe antes da intervenção do projeto", hint: "river bank" },
+                  { src: "https://placehold.co/400x400.png", alt: "Telhado de escola local com potencial para instalação de painéis solares", hint: "school rooftop" }
                 ].map((img, i) => (
                     <div key={i} className="rounded-lg overflow-hidden shadow-md aspect-square animate-fade-in group" style={{ animationDelay: `${i * 0.1 + 0.3}s` }}>
                         <Image 
