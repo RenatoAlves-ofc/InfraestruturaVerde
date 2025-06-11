@@ -3,8 +3,8 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'VerdeConectar',
-  description: 'Projeto Estrutura Verde - Cuidar do presente é regenerar o futuro.',
+  title: 'EstruturaVerde',
+  description: 'EstruturaVerde - Cuidar do presente é regenerar o futuro.',
 };
 
 export default function RootLayout({

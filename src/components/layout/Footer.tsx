@@ -15,7 +15,7 @@ export default function Footer() {
         <div>
           <Link href="/" className="flex items-center space-x-2 mb-4">
             <Leaf className="h-8 w-8 text-primary" />
-            <span className="font-headline text-2xl font-bold text-primary">VerdeConectar</span>
+            <span className="font-headline text-2xl font-bold text-primary">EstruturaVerde</span>
           </Link>
           <p className="text-sm">Cuidar do presente é regenerar o futuro.</p>
         </div>
@@ -30,7 +30,7 @@ export default function Footer() {
         <div>
           <h3 className="font-headline text-lg font-semibold mb-3 text-primary">Contato</h3>
           <ul className="space-y-2 text-sm">
-            <li className="flex items-center gap-2"><Mail size={16} /> contato@verdeconectar.org</li>
+            <li className="flex items-center gap-2"><Mail size={16} /> contato@estruturaverde.org</li>
             <li className="flex items-center gap-2"><Phone size={16} /> (XX) XXXXX-XXXX</li>
             <li className="flex items-center gap-2"><MapPinIcon size={16} /> Maranguape I, Paulista - PE</li>
           </ul>
@@ -53,7 +53,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="mt-8 border-t border-border pt-8 text-center text-sm">
-        <p>&copy; {new Date().getFullYear()} VerdeConectar. Todos os direitos reservados.</p>
+        <p>&copy; {new Date().getFullYear()} EstruturaVerde. Todos os direitos reservados.</p>
       </div>
     </footer>
   );

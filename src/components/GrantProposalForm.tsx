@@ -40,7 +40,7 @@ export default function GrantProposalForm() {
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
     defaultValues: {
-      projectName: 'Projeto Estrutura Verde',
+      projectName: 'EstruturaVerde',
       projectSummary: 'Iniciativa de sustentabilidade urbana focada em Maranguape I, Janga e Rio Paratibe, com eixos em ilhas de calor, naturalização de rios e energia solar.',
       projectGoals: 'Reduzir ilhas de calor, revitalizar o Rio Paratibe, democratizar acesso à energia solar, promover engajamento comunitário e educação ambiental.',
       targetAudience: 'Moradores de Maranguape I e Janga, estudantes, poder público local, ONGs ambientais, empresas com foco em ESG.',

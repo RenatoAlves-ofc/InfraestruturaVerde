@@ -8,7 +8,7 @@ export default function PrivacyPolicyPage() {
       <main className="container mx-auto px-4 py-16 min-h-screen">
         <h1 className="font-headline text-4xl text-primary mb-8">Política de Privacidade</h1>
         <div className="space-y-4 font-body text-foreground/80">
-          <p>Bem-vindo à Política de Privacidade do VerdeConectar.</p>
+          <p>Bem-vindo à Política de Privacidade do EstruturaVerde.</p>
           <p>Esta página informa sobre nossas políticas relativas à coleta, uso e divulgação de dados pessoais quando você usa nosso Serviço e as escolhas que você associou a esses dados.</p>
           
           <h2 className="font-headline text-2xl text-primary pt-4">Coleta e Uso de Informações</h2>
@@ -28,7 +28,7 @@ export default function PrivacyPolicyPage() {
           <p>Também podemos coletar informações sobre como o Serviço é acessado e usado ("Dados de Uso"). Esses Dados de Uso podem incluir informações como o endereço de Protocolo de Internet do seu computador (por exemplo, endereço IP), tipo de navegador, versão do navegador, as páginas do nosso Serviço que você visita, a hora e data da sua visita, o tempo gasto nessas páginas, identificadores únicos de dispositivos e outros dados de diagnóstico.</p>
 
           <h2 className="font-headline text-2xl text-primary pt-4">Uso de Dados</h2>
-          <p>O VerdeConectar usa os dados coletados para diversos fins:</p>
+          <p>O EstruturaVerde usa os dados coletados para diversos fins:</p>
           <ul className="list-disc list-inside ml-4">
             <li>Para fornecer e manter nosso Serviço</li>
             <li>Para notificá-lo sobre alterações em nosso Serviço</li>
@@ -49,7 +49,7 @@ export default function PrivacyPolicyPage() {
           <h2 className="font-headline text-2xl text-primary pt-4">Contate-Nos</h2>
           <p>Se você tiver alguma dúvida sobre esta Política de Privacidade, entre em contato conosco:</p>
           <ul className="list-disc list-inside ml-4">
-            <li>Por e-mail: contato@verdeconectar.org</li>
+            <li>Por e-mail: contato@estruturaverde.org</li>
           </ul>
         </div>
       </main>

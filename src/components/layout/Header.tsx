@@ -1,14 +1,27 @@
 import Link from 'next/link';
-import { Leaf } from 'lucide-react';
+import { Leaf, ChevronDown } from 'lucide-react';
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 import { Button } from '@/components/ui/button';
 
 const navItems = [
-  { label: 'Início', href: '#hero' },
   { label: 'Sobre', href: '#about' },
-  { label: 'Eixos', href: '#pillars' },
+  {
+    label: 'Eixo',
+    isDropdown: true,
+    subItems: [
+      { label: 'Combate às Ilhas de Calor', href: '#pillars' },
+      { label: 'Naturalização dos Rios', href: '#pillars' },
+      { label: 'Energia Limpa e Justa', href: '#pillars' },
+    ],
+  },
   { label: 'Explorar 3D', href: '#exploration' },
-  { label: 'Depoimentos', href: '#testimonials' },
-  { label: 'Financiamento', href: '#grant-proposal' },
+  { label: 'Depoimentos da Comunidade', href: '#testimonials' },
+  { label: 'Projeto', href: '#grant-proposal' },
 ];
 
 export default function Header() {
@@ -17,23 +30,36 @@ export default function Header() {
       <div className="container flex h-16 max-w-screen-2xl items-center justify-between">
         <Link href="/" className="flex items-center space-x-2">
           <Leaf className="h-8 w-8 text-primary" />
-          <span className="font-headline text-2xl font-bold text-primary">VerdeConectar</span>
+          <span className="font-headline text-2xl font-bold text-primary">EstruturaVerde</span>
         </Link>
         <nav className="hidden md:flex items-center space-x-6 text-sm font-medium">
-          {navItems.map((item) => (
-            <Link
-              key={item.label}
-              href={item.href}
-              className="text-foreground/80 transition-colors hover:text-foreground"
-            >
-              {item.label}
-            </Link>
-          ))}
+          {navItems.map((item) =>
+            item.isDropdown && item.subItems ? (
+              <DropdownMenu key={item.label}>
+                <DropdownMenuTrigger className="flex items-center text-foreground/80 transition-colors hover:text-foreground focus:outline-none">
+                  {item.label}
+                  <ChevronDown className="ml-1 h-4 w-4" />
+                </DropdownMenuTrigger>
+                <DropdownMenuContent>
+                  {item.subItems.map((subItem) => (
+                    <DropdownMenuItem key={subItem.label} asChild>
+                      <Link href={subItem.href}>{subItem.label}</Link>
+                    </DropdownMenuItem>
+                  ))}
+                </DropdownMenuContent>
+              </DropdownMenu>
+            ) : (
+              <Link
+                key={item.label}
+                href={item.href || '#'}
+                className="text-foreground/80 transition-colors hover:text-foreground"
+              >
+                {item.label}
+              </Link>
+            )
+          )}
         </nav>
-        <Button variant="default" size="sm" className="hidden md:inline-flex bg-accent hover:bg-accent/90 text-accent-foreground">
-           {/* Link de Apoie Agora removido, pode ser redirecionado para outra seção se necessário ou removido completamente */}
-           <Link href="#grant-proposal">Apoie Agora</Link>
-        </Button>
+        {/* O botão "Apoie Agora" foi removido pois o item "Projeto" no menu leva para a mesma seção de financiamento */}
         {/* TODO: Mobile Menu */}
       </div>
     </header>
