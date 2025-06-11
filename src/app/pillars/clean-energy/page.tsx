@@ -180,7 +180,7 @@ export default function CleanEnergyPage() {
                         ))}
                     </ul>
                     <ChartContainer config={chartConfig} className="mx-auto aspect-video max-h-[250px] w-full">
-                        <BarChart accessibilityLayer data={chartData} margin={{ top: 20, right: 20, left: 20, bottom: 5 }}>
+                        <BarChart accessibilityLayer data={chartData} margin={{ top: 20, right: 20, left: 20, bottom: 70 }}>
                             <CartesianGrid vertical={false} />
                             <XAxis dataKey="name" tickLine={false} tickMargin={10} axisLine={false} interval={0} angle={-30} textAnchor="end" height={60} />
                             <YAxis tickFormatter={(value) => `R$${value}`} />
