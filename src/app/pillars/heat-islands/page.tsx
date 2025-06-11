@@ -2,6 +2,41 @@
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Bar, BarChart, CartesianGrid, XAxis, YAxis, ResponsiveContainer, Tooltip } from 'recharts';
+import { ChartContainer, ChartTooltip, ChartTooltipContent, type ChartConfig } from '@/components/ui/chart';
+
+const viabilityData = [
+    { action: "Arborização", costText: "R$0-R$500", source: "ONGs, viveiros", impact: "Menos gastos energia/saúde" },
+    { action: "Pintura refletiva", costText: "R$150–R$300", source: "Doações, mutirões", impact: "Economia energética" },
+    { action: "Jardim de chuva/telhado", costText: "R$200–R$1000", source: "Projetos escolares, MEC", impact: "Prevenção danos" },
+    { action: "Mobiliário reciclado", costText: "R$100–R$300", source: "Resíduos doados", impact: "Inclusão social" },
+];
+
+const parseCost = (costText: string): number => {
+    const cleanedText = costText.replace(/R\$|\s/g, '');
+    let value = 0;
+    if (cleanedText.includes('mil')) {
+        const numPart = cleanedText.replace('mil', '');
+        const range = numPart.split(/-|–|a/);
+        value = parseFloat(range[range.length - 1]) * 1000;
+    } else {
+        const range = cleanedText.split(/-|–|a/);
+        value = parseFloat(range[range.length - 1]);
+    }
+    return isNaN(value) ? 0 : value;
+};
+
+const chartData = viabilityData.map(item => ({
+  name: item.action,
+  custo: parseCost(item.costText),
+}));
+
+const chartConfig = {
+  custo: {
+    label: "Custo Estimado (R$)",
+    color: "hsl(var(--chart-1))",
+  },
+} satisfies ChartConfig;
 
 export default function HeatIslandsPage() {
   return (
@@ -132,11 +167,19 @@ export default function HeatIslandsPage() {
                   </CardHeader>
                   <CardContent>
                     <ul className="list-disc list-inside space-y-1 text-sm">
-                        <li><strong>Arborização:</strong> Custo (R$0-R$500), Fonte (ONGs, viveiros), Impacto (Menos gastos energia/saúde).</li>
-                        <li><strong>Pintura refletiva:</strong> Custo (R$150–R$300), Fonte (Doações, mutirões), Impacto (Economia energética).</li>
-                        <li><strong>Jardim de chuva/telhado:</strong> Custo (R$200–R$1000), Fonte (Projetos escolares, MEC), Impacto (Prevenção danos).</li>
-                        <li><strong>Mobiliário reciclado:</strong> Custo (R$100–R$300), Fonte (Resíduos doados), Impacto (Inclusão social).</li>
+                        {viabilityData.map((item, index) => (
+                            <li key={index}><strong>{item.action}:</strong> Custo ({item.costText}), Fonte ({item.source}), Impacto ({item.impact}).</li>
+                        ))}
                     </ul>
+                    <ChartContainer config={chartConfig} className="mx-auto aspect-video max-h-[250px] w-full mt-4">
+                        <BarChart accessibilityLayer data={chartData} margin={{ top: 20, right: 20, left: 20, bottom: 5 }}>
+                            <CartesianGrid vertical={false} />
+                            <XAxis dataKey="name" tickLine={false} tickMargin={10} axisLine={false} interval={0} angle={-30} textAnchor="end" height={60} />
+                            <YAxis tickFormatter={(value) => `R$${value}`} />
+                            <ChartTooltip content={<ChartTooltipContent />} />
+                            <Bar dataKey="custo" fill="var(--color-custo)" radius={4} />
+                        </BarChart>
+                    </ChartContainer>
                   </CardContent>
                 </Card>
             </div>

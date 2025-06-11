@@ -2,6 +2,42 @@
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Bar, BarChart, CartesianGrid, XAxis, YAxis, ResponsiveContainer, Tooltip } from 'recharts';
+import { ChartContainer, ChartTooltip, ChartTooltipContent, type ChartConfig } from '@/components/ui/chart';
+
+const viabilityData = [
+    { action: "Miniusinas solares", costText: "R$20-25 mil", source: "BNDES, Neoenergia", impact: "Redução conta de luz" },
+    { action: "Educação eficiência", costText: "R$300–R$700", source: "ANEEL, univ.", impact: "Consumo consciente" },
+    { action: "Luminárias solares", costText: "R$1.2-2 mil/un", source: "Emendas, fundos", impact: "Segurança, economia" },
+    { action: "Cooperativas solares", costText: "R$1-2 mil/turma", source: "Pronatec, ONGs", impact: "Geração de renda" },
+];
+
+const parseCost = (costText: string): number => {
+    const cleanedText = costText.replace(/R\$|\s|\/un|\/turma/g, '');
+    let value = 0;
+    if (cleanedText.includes('mil')) {
+        const numPart = cleanedText.replace('mil', '').replace(',','.'); // Handle 1.2 for 1200
+        const range = numPart.split(/-|–|a/);
+        value = parseFloat(range[range.length - 1]) * 1000;
+    } else {
+        const range = cleanedText.split(/-|–|a/);
+        value = parseFloat(range[range.length - 1]);
+    }
+    return isNaN(value) ? 0 : value;
+};
+
+const chartData = viabilityData.map(item => ({
+  name: item.action,
+  custo: parseCost(item.costText),
+}));
+
+const chartConfig = {
+  custo: {
+    label: "Custo Estimado (R$)",
+    color: "hsl(var(--chart-3))", // Using a different chart color
+  },
+} satisfies ChartConfig;
+
 
 export default function CleanEnergyPage() {
   return (
@@ -134,11 +170,19 @@ export default function CleanEnergyPage() {
                   </CardHeader>
                   <CardContent>
                     <ul className="list-disc list-inside space-y-1 text-sm">
-                        <li><strong>Miniusinas solares:</strong> Custo (R$20-25 mil), Fonte (BNDES, Neoenergia), Impacto (Redução conta de luz).</li>
-                        <li><strong>Educação eficiência:</strong> Custo (R$300–R$700), Fonte (ANEEL, univ.), Impacto (Consumo consciente).</li>
-                        <li><strong>Luminárias solares:</strong> Custo (R$1.2-2 mil/un), Fonte (Emendas, fundos), Impacto (Segurança, economia).</li>
-                        <li><strong>Cooperativas solares:</strong> Custo (R$1-2 mil/turma), Fonte (Pronatec, ONGs), Impacto (Geração de renda).</li>
+                        {viabilityData.map((item, index) => (
+                            <li key={index}><strong>{item.action}:</strong> Custo ({item.costText}), Fonte ({item.source}), Impacto ({item.impact}).</li>
+                        ))}
                     </ul>
+                    <ChartContainer config={chartConfig} className="mx-auto aspect-video max-h-[250px] w-full mt-4">
+                        <BarChart accessibilityLayer data={chartData} margin={{ top: 20, right: 20, left: 20, bottom: 5 }}>
+                            <CartesianGrid vertical={false} />
+                            <XAxis dataKey="name" tickLine={false} tickMargin={10} axisLine={false} interval={0} angle={-30} textAnchor="end" height={60} />
+                            <YAxis tickFormatter={(value) => `R$${value}`} />
+                            <ChartTooltip content={<ChartTooltipContent />} />
+                            <Bar dataKey="custo" fill="var(--color-custo)" radius={4} />
+                        </BarChart>
+                    </ChartContainer>
                   </CardContent>
                 </Card>
             </div>
