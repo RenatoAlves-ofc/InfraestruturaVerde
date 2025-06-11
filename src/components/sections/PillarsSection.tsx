@@ -6,32 +6,38 @@ const pillarsData = [
   {
     icon: Trees,
     title: "Combate às Ilhas de Calor",
-    description: "Implementação de arborização urbana estratégica e fomento à agricultura regenerativa em Maranguape I para reduzir temperaturas locais, melhorar a qualidade do ar e aumentar a biodiversidade.",
+    description: "Implementação de arborização urbana estratégica e fomento à agricultura regenerativa em Maranguape I para reduzir temperaturas locais, melhorar a qualidade do ar e aumentar a biodiversidade. Diagnóstico: Maranguape I apresenta urbanização desordenada, ausência de áreas verdes e predomínio de superfícies impermeáveis (asfalto, concreto), gerando ilhas de calor. Sintomas incluem aumento da temperatura, sensação térmica elevada e mais consumo de energia. Problemática: Agrava saúde pública, causa desigualdade climática, pressiona infraestrutura e há perda de biodiversidade.",
     imageUrl: "https://placehold.co/400x300.png",
     imageAlt: "Árvores em área urbana",
     imageHint: "urban greening",
     ctaText: "Saiba Mais",
-    ctaHref: "#", // Placeholder link
+    ctaHref: "#", 
+    viabilityTitle: "Viabilidade Sustentável",
+    viabilityDetails: "Viabilidade alcançada com soluções de baixo custo e alto impacto como arborização participativa (mudas de viveiros públicos/ONGs), pintura refletiva comunitária (doações, mutirões) e jardins de chuva. O retorno inclui economia de energia, valorização imobiliária e melhoria da saúde pública."
   },
   {
     icon: Waves,
     title: "Naturalização do Rio Paratibe",
-    description: "Revitalização do Rio Paratibe utilizando soluções baseadas na natureza, como a restauração de matas ciliares e a criação de zonas úmidas, para melhorar a qualidade da água e a resiliência a inundações.",
+    description: "Revitalização do Rio Paratibe utilizando soluções baseadas na natureza, como a restauração de matas ciliares e a criação de zonas úmidas, para melhorar a qualidade da água e a resiliência a inundações. Diagnóstico: O rio corta áreas urbanas com ocupação desordenada e despejo de resíduos. Apresenta águas poluídas e margens canalizadas ou assoreadas. Problemática: Canalização excessiva causa erosão, falta de mata ciliar gera poluição e ocupações irregulares aumentam riscos.",
     imageUrl: "https://placehold.co/400x300.png",
     imageAlt: "Rio sendo naturalizado",
     imageHint: "river restoration",
     ctaText: "Saiba Mais",
-    ctaHref: "/reports/rio-paratibe-tecnico.pdf", // Placeholder PDF link
+    ctaHref: "/reports/rio-paratibe-tecnico.pdf",
+    viabilityTitle: "Viabilidade Sustentável",
+    viabilityDetails: "Sustentabilidade via replantio de mata ciliar (viveiros, ONGs), revitalização de várzeas para lazer e educação (secretarias, parcerias locais) e captação de água da chuva com biofiltros (programas governamentais, universidades). Promove retorno ambiental e social engajando a comunidade."
   },
   {
     icon: Zap,
     title: "Democratização da Energia Solar",
-    description: "Promoção do acesso à energia solar fotovoltaica nos bairros de Maranguape I e Janga, visando combater a pobreza energética, reduzir custos para as famílias e incentivar o uso de energia limpa.",
+    description: "Promoção do acesso à energia solar fotovoltaica nos bairros de Maranguape I e Janga, visando combater a pobreza energética, reduzir custos para as famílias e incentivar o uso de energia limpa. Diagnóstico: Pobreza energética afeta famílias, potencial solar é subutilizado e há baixo acesso à tecnologia. Problemática: Injustiça energética, onde o acesso à energia limpa não é democrático, afetando desproporcionalmente comunidades de baixa renda.",
     imageUrl: "https://placehold.co/400x300.png",
     imageAlt: "Painéis solares em telhados",
     imageHint: "solar panels infographic",
     ctaText: "Saiba Mais",
-    ctaHref: "#", // Placeholder link
+    ctaHref: "#", 
+    viabilityTitle: "Viabilidade Sustentável",
+    viabilityDetails: "Foco no retorno direto à comunidade com miniusinas solares (editais, fundos socioambientais), educação para eficiência energética (programas ANEEL, universidades) e cooperativas locais. Estimula empregos verdes e justiça energética."
   },
 ];
 

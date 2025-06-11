@@ -3,6 +3,7 @@ import { Button } from '@/components/ui/button';
 import type { LucideIcon } from 'lucide-react';
 import Link from 'next/link';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 interface PillarCardProps {
   icon: LucideIcon;
@@ -14,6 +15,8 @@ interface PillarCardProps {
   ctaText: string;
   ctaHref?: string;
   ctaAction?: () => void;
+  viabilityTitle?: string;
+  viabilityDetails?: string;
 }
 
 export default function PillarCard({
@@ -26,6 +29,8 @@ export default function PillarCard({
   ctaText,
   ctaHref,
   ctaAction,
+  viabilityTitle,
+  viabilityDetails,
 }: PillarCardProps) {
   return (
     <Card className="flex flex-col h-full shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
@@ -45,9 +50,21 @@ export default function PillarCard({
         </div>
       </CardHeader>
       <CardContent className="flex-grow">
-        <p className="font-body text-foreground/80 text-sm leading-relaxed">
+        <p className="font-body text-foreground/80 text-sm leading-relaxed mb-3">
           {description}
         </p>
+        {viabilityTitle && viabilityDetails && (
+          <Accordion type="single" collapsible className="w-full">
+            <AccordionItem value="viability" className="border-b-0">
+              <AccordionTrigger className="text-sm font-semibold py-2 text-primary hover:no-underline hover:text-primary/90 [&[data-state=open]>svg]:text-primary">
+                {viabilityTitle}
+              </AccordionTrigger>
+              <AccordionContent className="text-xs text-foreground/70 pt-1 pb-2">
+                {viabilityDetails}
+              </AccordionContent>
+            </AccordionItem>
+          </Accordion>
+        )}
       </CardContent>
       <CardFooter>
         {ctaHref ? (
