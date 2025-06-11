@@ -14,11 +14,11 @@ export default function ExplorationSection() {
           Veja a transformação em 3D
         </h2>
         <p className="font-body text-lg text-foreground/80 max-w-2xl mx-auto mb-8">
-          Explore nossa maquete interativa com as soluções planejadas para Maranguape I, Janga e o Rio Paratibe. Navegue pela transformação e visualize o futuro do bairro.
+          Explore nossa maquete interativa com as soluções planejadas para Maranguape I, Janga e o Rio Paratibe. Navegue pela transformação e visualize o futuro do bairro diretamente aqui ou abra no Tinkercad para mais opções.
         </p>
-        <Button size="lg" variant="default" className="bg-accent hover:bg-accent/90 text-accent-foreground" asChild>
+        <Button size="lg" variant="default" className="bg-accent hover:bg-accent/90 text-accent-foreground mb-10" asChild>
           <Link href={tinkercadModelUrl} target="_blank" rel="noopener noreferrer">
-            Abrir Visualização 3D
+            Abrir no Tinkercad
           </Link>
         </Button>
         <div className="mt-12 rounded-lg overflow-hidden shadow-xl aspect-video max-w-4xl mx-auto">
