@@ -13,7 +13,7 @@ const pillarsData = [
     ctaText: "Saiba Mais",
     ctaHref: "/pillars/heat-islands",
     viabilityTitle: "Viabilidade Sustentável",
-    viabilityDetails: "Ações de baixo custo com arborização participativa (ONGs/viveiros), pintura refletiva (doações) e jardins de chuva (fundos escolares). Retorno em economia de energia e saúde."
+    viabilityDetails: "Viabilidade por arborização (ONGs/viveiros), pintura refletiva (doações) e jardins de chuva (fundos escolares). Retorno: economia de energia/saúde."
   },
   {
     icon: Waves,
@@ -25,7 +25,7 @@ const pillarsData = [
     ctaText: "Saiba Mais",
     ctaHref: "/pillars/paratibe-river",
     viabilityTitle: "Viabilidade Sustentável",
-    viabilityDetails: "Replantio com ONGs (PSA), revitalização de várzeas com apoio público/privado, e biofiltros com suporte técnico de universidades/governo. Beneficia o meio ambiente e a comunidade."
+    viabilityDetails: "Viabilidade por replantio (ONGs/PSA), revitalização de várzeas (apoio público/privado) e biofiltros (suporte técnico). Retorno: valorização urbana, turismo."
   },
   {
     icon: Zap,
@@ -37,7 +37,7 @@ const pillarsData = [
     ctaText: "Saiba Mais",
     ctaHref: "/pillars/clean-energy",
     viabilityTitle: "Viabilidade Sustentável",
-    viabilityDetails: "Miniusinas via editais e fundos, educação energética (ANEEL/universidades) e fomento a cooperativas locais, gerando empregos verdes e autonomia."
+    viabilityDetails: "Viabilidade por miniusinas (editais/fundos), educação energética (ANEEL/univ.) e cooperativas. Retorno: redução de custos, empregos verdes."
   },
 ];
 
@@ -50,7 +50,7 @@ export default function PillarsSection() {
             Sinergia para um Futuro Sustentável
           </h2>
           <p className="font-body text-lg text-foreground/80 max-w-3xl mx-auto">
-            Nossos três pilares, cocriados com a comunidade, não são independentes: eles se fortalecem mutuamente. Mais verde e um rio revitalizado melhoram o clima local e a qualidade de vida, enquanto a energia solar acessível traz justiça social e econômica. Juntos, esses eixos impulsionam uma transformação completa e sustentável em Paulista. Mergulhe em cada um para entender essa visão integrada.
+            Nossos três eixos, cocriados com a comunidade, não são independentes: eles se fortalecem mutuamente. Mais verde e um rio revitalizado melhoram o clima local e a qualidade de vida, enquanto a energia solar acessível traz justiça social e econômica. Juntos, esses eixos impulsionam uma transformação completa e sustentável em Paulista. Mergulhe em cada um para entender essa visão integrada.
           </p>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -64,4 +64,3 @@ export default function PillarsSection() {
     </section>
   );
 }
-
