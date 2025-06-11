@@ -40,10 +40,10 @@ export default function PillarsSection() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
           <h2 className="font-headline text-4xl md:text-5xl font-bold text-primary mb-4">
-            Nossos Eixos de Atuação
+            Nossos Eixos de Atuação Interconectados
           </h2>
-          <p className="font-body text-lg text-foreground/80 max-w-2xl mx-auto">
-            Conheça as três frentes que orientam nossas ações para um futuro mais verde e justo.
+          <p className="font-body text-lg text-foreground/80 max-w-3xl mx-auto">
+            Nossos eixos de atuação não são isolados; eles se interconectam para criar um impacto sinérgico e abrangente. O combate às ilhas de calor, através da arborização e agricultura regenerativa, melhora a qualidade do ar e do solo, o que beneficia diretamente a naturalização do Rio Paratibe. Ambos os eixos fortalecem a resiliência ambiental e a biodiversidade local. Paralelamente, a democratização da energia solar promove a justiça social e energética, reduzindo custos para as famílias e fomentando um futuro mais sustentável, complementando os benefícios ambientais alcançados.
           </p>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
