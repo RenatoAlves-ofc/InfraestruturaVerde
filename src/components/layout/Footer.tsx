@@ -39,8 +39,8 @@ export default function Footer() {
         <div>
           <h3 className="font-headline text-lg font-semibold mb-3 text-primary">Links Úteis</h3>
           <ul className="space-y-2 text-sm">
-            <li><Link href="#about" className="hover:text-primary transition-colors">Sobre o Projeto</Link></li>
-            <li><Link href="#pillars" className="hover:text-primary transition-colors">Nossos Eixos</Link></li>
+            <li><Link href="/#about" className="hover:text-primary transition-colors">Sobre o Projeto</Link></li>
+            <li><Link href="/#pillars" className="hover:text-primary transition-colors">Nossos Eixos</Link></li>
             <li><Link href="/privacy-policy" className="hover:text-primary transition-colors">Política de Privacidade</Link></li>
           </ul>
         </div>
