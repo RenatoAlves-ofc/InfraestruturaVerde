@@ -6,22 +6,16 @@ const testimonials = [
     quote: "O projeto Estrutura Verde trouxe mais vida e esperança para nossa comunidade. As árvores já fazem a diferença no calor!",
     author: "Maria Silva",
     role: "Moradora de Maranguape I",
-    avatarUrl: "https://placehold.co/100x100.png",
-    avatarHint: "person portrait",
   },
   {
     quote: "Como estudante, participar das ações de naturalização do Rio Paratibe foi uma experiência incrível de aprendizado e cidadania.",
     author: "João Pereira",
     role: "Estudante Universitário",
-    avatarUrl: "https://placehold.co/100x100.png",
-    avatarHint: "person portrait",
   },
   {
     quote: "A iniciativa de energia solar é um marco para combater a pobreza energética e promover a sustentabilidade em nossa região.",
     author: "Ana Costa",
     role: "Professora Local",
-    avatarUrl: "https://placehold.co/100x100.png",
-    avatarHint: "person portrait",
   },
 ];
 
