@@ -18,9 +18,15 @@ export default function Footer() {
             <span className="font-headline text-2xl font-bold text-primary">EstruturaVerde</span>
           </Link>
           <p className="text-sm">Cuidar do presente é regenerar o futuro.</p>
-          <div className="mt-3">
-            <p className="text-sm font-semibold text-primary">Orientação:</p>
-            <p className="text-sm">Professora Beatriz Salgueiro</p>
+          <div className="mt-3 space-y-1">
+            <div>
+              <p className="text-sm font-semibold text-primary">Orientação:</p>
+              <p className="text-sm">Professora Beatriz Salgueiro</p>
+            </div>
+            <div>
+              <p className="text-sm font-semibold text-primary">Grupo:</p>
+              <p className="text-sm"> {/* Informações do grupo aqui */} </p>
+            </div>
           </div>
         </div>
         <div>
