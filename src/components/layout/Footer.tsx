@@ -24,7 +24,6 @@ export default function Footer() {
           <ul className="space-y-2 text-sm">
             <li><Link href="#about" className="hover:text-primary transition-colors">Sobre o Projeto</Link></li>
             <li><Link href="#pillars" className="hover:text-primary transition-colors">Nossos Eixos</Link></li>
-            <li><Link href="#help" className="hover:text-primary transition-colors">Como Ajudar</Link></li>
             <li><Link href="/privacy-policy" className="hover:text-primary transition-colors">Política de Privacidade</Link></li>
           </ul>
         </div>

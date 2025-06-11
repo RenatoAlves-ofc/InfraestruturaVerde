@@ -7,7 +7,6 @@ const navItems = [
   { label: 'Sobre', href: '#about' },
   { label: 'Eixos', href: '#pillars' },
   { label: 'Explorar 3D', href: '#exploration' },
-  { label: 'Apoie', href: '#help' },
   { label: 'Depoimentos', href: '#testimonials' },
   { label: 'Financiamento', href: '#grant-proposal' },
 ];
@@ -32,7 +31,8 @@ export default function Header() {
           ))}
         </nav>
         <Button variant="default" size="sm" className="hidden md:inline-flex bg-accent hover:bg-accent/90 text-accent-foreground">
-           <a href="#help">Apoie Agora</a>
+           {/* Link de Apoie Agora removido, pode ser redirecionado para outra seção se necessário ou removido completamente */}
+           <Link href="#grant-proposal">Apoie Agora</Link>
         </Button>
         {/* TODO: Mobile Menu */}
       </div>
