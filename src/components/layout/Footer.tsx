@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { Leaf, Mail, MapPinIcon, Phone } from 'lucide-react';
+import { Leaf } from 'lucide-react';
 
 const partnerLogos = [
   { src: 'https://placehold.co/120x60.png', alt: 'Parceiro 1', dataAiHint: 'logo' },
@@ -22,7 +22,7 @@ export default function Footer() {
 
   return (
     <footer className="bg-secondary text-secondary-foreground py-12">
-      <div className="container mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div className="container mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         <div>
           <Link href="/" className="flex items-center space-x-2 mb-4">
             <Leaf className="h-8 w-8 text-primary" />
@@ -48,14 +48,6 @@ export default function Footer() {
             <li><Link href="#about" className="hover:text-primary transition-colors">Sobre o Projeto</Link></li>
             <li><Link href="#pillars" className="hover:text-primary transition-colors">Nossos Eixos</Link></li>
             <li><Link href="/privacy-policy" className="hover:text-primary transition-colors">Política de Privacidade</Link></li>
-          </ul>
-        </div>
-        <div>
-          <h3 className="font-headline text-lg font-semibold mb-3 text-primary">Contato</h3>
-          <ul className="space-y-2 text-sm">
-            <li className="flex items-center gap-2"><Mail size={16} /> contato@estruturaverde.org</li>
-            <li className="flex items-center gap-2"><Phone size={16} /> (XX) XXXXX-XXXX</li>
-            <li className="flex items-center gap-2"><MapPinIcon size={16} /> Maranguape I, Paulista - PE</li>
           </ul>
         </div>
         <div>

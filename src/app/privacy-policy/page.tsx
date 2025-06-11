@@ -64,14 +64,6 @@ export default function PrivacyPolicyPage() {
             <p>Podemos atualizar nossa Política de Privacidade de tempos em tempos. Notificaremos você sobre quaisquer alterações publicando a nova Política de Privacidade nesta página.</p>
             <p className="mt-2">Aconselhamos que você revise esta Política de Privacidade periodicamente para quaisquer alterações. As alterações a esta Política de Privacidade entram em vigor quando são publicadas nesta página.</p>
           </section>
-
-          <section>
-            <h2 className="font-headline text-2xl lg:text-3xl text-primary mb-4">Contate-Nos</h2>
-            <p>Se você tiver alguma dúvida sobre esta Política de Privacidade, entre em contato conosco:</p>
-            <ul className="list-disc list-inside ml-4 space-y-1 mt-2">
-              <li>Por e-mail: contato@estruturaverde.org</li>
-            </ul>
-          </section>
         </div>
       </main>
       <Footer />
