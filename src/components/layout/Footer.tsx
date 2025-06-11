@@ -9,6 +9,16 @@ const partnerLogos = [
 ];
 
 export default function Footer() {
+  const groupMembers = [
+    'João Henrique',
+    'João Vitor Souza',
+    'Letícia Maria',
+    'Letícia Santana',
+    'Luckas Alexandre',
+    'Renato Alves',
+    'Suzanny Moura',
+  ];
+
   return (
     <footer className="bg-secondary text-secondary-foreground py-12">
       <div className="container mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -23,9 +33,11 @@ export default function Footer() {
               <p className="text-sm font-semibold text-primary">Orientação:</p>
               <p className="text-sm">Professora Beatriz Salgueiro</p>
             </div>
-            <div>
+            <div className="mt-2">
               <p className="text-sm font-semibold text-primary">Grupo:</p>
-              <p className="text-sm"> {/* Informações do grupo aqui */} </p>
+              {groupMembers.map((member) => (
+                <p key={member} className="text-sm">{member}</p>
+              ))}
             </div>
           </div>
         </div>
