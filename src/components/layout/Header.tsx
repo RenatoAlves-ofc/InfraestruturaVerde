@@ -32,7 +32,7 @@ export default function Header() {
           <Leaf className="h-8 w-8 text-primary" />
           <span className="font-headline text-2xl font-bold text-primary">EstruturaVerde</span>
         </Link>
-        <nav className="hidden md:flex items-center space-x-8 text-sm font-medium"> {/* Aumentado space-x-6 para space-x-8 */}
+        <nav className="hidden md:flex items-center space-x-4 text-sm font-medium"> {/* Alterado space-x-8 para space-x-4 */}
           {navItems.map((item) =>
             item.isDropdown && item.subItems ? (
               <DropdownMenu key={item.label}>
