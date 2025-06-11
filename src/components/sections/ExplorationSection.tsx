@@ -10,10 +10,10 @@ export default function ExplorationSection() {
       <div className="container mx-auto px-4 text-center">
         <Globe className="h-16 w-16 text-primary mx-auto mb-6" />
         <h2 className="font-headline text-4xl md:text-5xl font-bold text-primary mb-4">
-          Veja a transformação em 3D
+          Explore Nossa Visão em 3D
         </h2>
-        <p className="font-body text-lg text-foreground/80 max-w-2xl mx-auto mb-8">
-          Explore nossa maquete interativa com as soluções planejadas para Maranguape I, Janga e o Rio Paratibe. Clique no botão abaixo para visualizar o futuro do bairro no Tinkercad.
+        <p className="font-body text-lg text-foreground/80 max-w-3xl mx-auto mb-8">
+          Navegue por uma <strong>simulação conceitual em 3D</strong> de como as soluções do EstruturaVerde podem transformar Maranguape I, Janga e as margens do Rio Paratibe. Esta maquete virtual oferece uma representação artística do nosso plano. Clique no botão abaixo para explorar o modelo no Tinkercad e ter uma ideia do futuro que estamos construindo juntos.
         </p>
         <Button size="lg" variant="default" className="bg-accent hover:bg-accent/90 text-accent-foreground mb-10" asChild>
           <Link href={tinkercadModelUrl} target="_blank" rel="noopener noreferrer">
