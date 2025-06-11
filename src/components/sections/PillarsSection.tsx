@@ -6,7 +6,7 @@ const pillarsData = [
   {
     icon: Trees,
     title: "Combate às Ilhas de Calor",
-    description: "Maranguape I sofre com superaquecimento devido à urbanização densa e falta de verde. Propomos arborização, telhados verdes e pavimentos permeáveis para resfriar o bairro, melhorar a qualidade do ar e aumentar o bem-estar comunitário.",
+    description: "Em Maranguape I, reduzimos o superaquecimento com arborização, telhados verdes e pavimentos permeáveis, melhorando a qualidade do ar e o bem-estar.",
     imageUrl: "https://placehold.co/400x300.png",
     imageAlt: "Árvores em área urbana amenizando o calor",
     imageHint: "urban greening",
@@ -18,19 +18,19 @@ const pillarsData = [
   {
     icon: Waves,
     title: "Naturalização do Rio Paratibe",
-    description: "O Rio Paratibe enfrenta degradação pela poluição e canalização. Buscamos revitalizá-lo com mata ciliar, descanalização parcial e criação de parques lineares, transformando-o em um corredor ecológico e espaço de convívio.",
+    description: "Revitalizamos o Rio Paratibe com mata ciliar e parques lineares, transformando-o em um corredor ecológico vital e espaço de convívio comunitário.",
     imageUrl: "https://placehold.co/400x300.png",
     imageAlt: "Rio com margens naturalizadas e vegetação",
     imageHint: "river restoration",
     ctaText: "Saiba Mais",
     ctaHref: "/pillars/paratibe-river",
     viabilityTitle: "Viabilidade Sustentável",
-    viabilityDetails: "Replantio de mata ciliar (ONGs, PSA), revitalização de várzeas para lazer (secretarias, parcerias) e captação de água de chuva com biofiltros (governo, universidades). Promove retorno ambiental e social."
+    viabilityDetails: "Replantio de mata ciliar (ONGs, PSA), revitalização de várzeas para lazer e educação (secretarias, parcerias) e captação de água de chuva com biofiltros (governo, universidades). Promove retorno ambiental e social."
   },
   {
     icon: Zap,
     title: "Democratização da Energia Solar",
-    description: "Muitas famílias enfrentam pobreza energética e acesso limitado a tecnologias limpas. Implementaremos miniusinas solares comunitárias e programas de educação em eficiência para garantir acesso justo e reduzir custos.",
+    description: "Implementamos miniusinas solares comunitárias e educação em eficiência energética, garantindo acesso justo, reduzindo custos e combatendo a pobreza energética.",
     imageUrl: "https://placehold.co/400x300.png",
     imageAlt: "Painéis solares instalados em telhados comunitários",
     imageHint: "solar panels community",
@@ -50,7 +50,7 @@ export default function PillarsSection() {
             Sinergia para um Futuro Sustentável
           </h2>
           <p className="font-body text-lg text-foreground/80 max-w-3xl mx-auto">
-            Os três eixos do EstruturaVerde, cocriados com a comunidade, atuam em sinergia. Juntos, combatem ilhas de calor, revitalizam o Rio Paratibe e promovem energia justa, impulsionando uma transformação socioambiental abrangente. Explore cada pilar para descobrir como essa transformação integrada acontece.
+            Os três eixos do EstruturaVerde, cocriados com a comunidade, atuam em poderosa sinergia. Soluções para ilhas de calor, como mais áreas verdes, auxiliam na revitalização do Rio Paratibe. Ambas as frentes são fortalecidas pela energia solar comunitária, que promove justiça social e energética. Juntos, impulsionam uma transformação socioambiental completa. Explore cada pilar para ver os detalhes dessa abordagem integrada.
           </p>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -64,4 +64,3 @@ export default function PillarsSection() {
     </section>
   );
 }
-
