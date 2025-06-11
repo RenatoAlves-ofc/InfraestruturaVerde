@@ -99,30 +99,6 @@ export default function AboutSection() {
         </div>
         
         <div className="mt-16 lg:mt-24 text-center">
-            <h3 className="font-headline text-3xl font-semibold text-primary mb-6 flex items-center justify-center"><Users size={28} className="mr-3 text-primary/80" />A Voz da Comunidade: Nossos Eixos</h3>
-            <p className="font-body text-foreground/80 max-w-3xl mx-auto mb-8">
-              O EstruturaVerde é construído sobre três eixos principais, cada um abordando um desafio crítico identificado em colaboração com a comunidade local. Clique para explorar cada eixo em detalhe:
-            </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                <Link href="/pillars/heat-islands" className="block p-6 bg-card rounded-lg shadow-lg hover:shadow-xl transition-shadow border border-transparent hover:border-primary/50">
-                    <Leaf size={36} className="mx-auto mb-3 text-primary"/>
-                    <h4 className="font-headline text-xl text-primary mb-2">Combate às Ilhas de Calor</h4>
-                    <p className="font-body text-sm text-foreground/70">Soluções verdes para reduzir a temperatura e melhorar a qualidade de vida em Maranguape I.</p>
-                </Link>
-                 <Link href="/pillars/paratibe-river" className="block p-6 bg-card rounded-lg shadow-lg hover:shadow-xl transition-shadow border border-transparent hover:border-primary/50">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mx-auto mb-3 text-primary lucide lucide-waves"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg>
-                    <h4 className="font-headline text-xl text-primary mb-2">Naturalização do Rio Paratibe</h4>
-                    <p className="font-body text-sm text-foreground/70">Revitalizar o rio, restaurando seu ecossistema e reintegrando-o à vida urbana.</p>
-                </Link>
-                 <Link href="/pillars/clean-energy" className="block p-6 bg-card rounded-lg shadow-lg hover:shadow-xl transition-shadow border border-transparent hover:border-primary/50">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mx-auto mb-3 text-primary lucide lucide-zap"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-                    <h4 className="font-headline text-xl text-primary mb-2">Energia Limpa e Acesso Justo</h4>
-                    <p className="font-body text-sm text-foreground/70">Democratizar o acesso à energia solar, combatendo a pobreza energética.</p>
-                </Link>
-            </div>
-        </div>
-
-        <div className="mt-16 lg:mt-24 text-center">
             <h3 className="font-headline text-3xl font-semibold text-primary mb-8">Galeria de Imagens de Campo</h3>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 {[
@@ -149,5 +125,3 @@ export default function AboutSection() {
     </section>
   );
 }
-
-    

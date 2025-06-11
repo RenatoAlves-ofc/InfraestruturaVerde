@@ -50,7 +50,7 @@ export default function PillarsSection() {
             Sinergia para um Futuro Sustentável
           </h2>
           <p className="font-body text-lg text-foreground/80 max-w-3xl mx-auto">
-            Nossos eixos de atuação não são isolados; eles se interconectam para criar um impacto sinérgico e abrangente. O combate às ilhas de calor, através da arborização e agricultura regenerativa, melhora a qualidade do ar e do solo, o que beneficia diretamente a naturalização do Rio Paratibe. Ambos os eixos fortalecem a resiliência ambiental e a biodiversidade local. Paralelamente, a democratização da energia solar promove a justiça social e energética, reduzindo custos para as famílias e fomentando um futuro mais sustentável, complementando os benefícios ambientais alcançados.
+            Nossos três eixos principais de atuação, construídos em colaboração com a comunidade, não são isolados; eles se interconectam para criar um impacto sinérgico e abrangente. O combate às ilhas de calor melhora a qualidade do ar e do solo, beneficiando a naturalização do Rio Paratibe, e ambos fortalecem a resiliência ambiental. Paralelamente, a democratização da energia solar promove justiça social e energética. Explore cada eixo abaixo para ver os detalhes dessa transformação integrada.
           </p>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
