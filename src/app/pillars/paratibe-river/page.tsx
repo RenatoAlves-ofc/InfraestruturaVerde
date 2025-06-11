@@ -18,11 +18,11 @@ const parseCost = (costText: string): number => {
     const cleanedText = costText.replace(/R\$|\s/g, '');
     let value = 0;
     if (cleanedText.includes('mil')) {
-        const numPart = cleanedText.replace('mil', '');
+        const numPart = cleanedText.replace('mil', '').replace(',','.');
         const range = numPart.split(/-|–|a/);
         value = parseFloat(range[range.length - 1]) * 1000;
     } else {
-        const range = numPart.split(/-|–|a/);
+        const range = cleanedText.split(/-|–|a/);
         value = parseFloat(range[range.length - 1]);
     }
     return isNaN(value) ? 0 : value;
