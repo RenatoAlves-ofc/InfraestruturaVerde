@@ -6,38 +6,38 @@ const pillarsData = [
   {
     icon: Trees,
     title: "Combate às Ilhas de Calor",
-    description: "Em Maranguape I, reduzimos o superaquecimento com arborização, telhados verdes e pavimentos permeáveis, melhorando a qualidade do ar e o bem-estar.",
+    description: "Transformamos Maranguape I com mais áreas verdes e soluções inteligentes, aliviando o calor, purificando o ar e elevando a qualidade de vida da comunidade.",
     imageUrl: "https://placehold.co/400x300.png",
     imageAlt: "Árvores em área urbana amenizando o calor",
     imageHint: "urban greening",
     ctaText: "Saiba Mais",
     ctaHref: "/pillars/heat-islands",
     viabilityTitle: "Viabilidade Sustentável",
-    viabilityDetails: "Soluções de baixo custo e alto impacto como arborização participativa (viveiros públicos/ONGs), pintura refletiva (doações, mutirões) e jardins de chuva. Retorno inclui economia de energia e melhoria da saúde."
+    viabilityDetails: "Ações de baixo custo com arborização participativa (ONGs/viveiros), pintura refletiva (doações) e jardins de chuva (fundos escolares). Retorno em economia de energia e saúde."
   },
   {
     icon: Waves,
     title: "Naturalização do Rio Paratibe",
-    description: "Revitalizamos o Rio Paratibe com mata ciliar e parques lineares, transformando-o em um corredor ecológico vital e espaço de convívio comunitário.",
+    description: "Devolvemos a vida ao Rio Paratibe, restaurando suas margens com mata ciliar e criando um oásis ecológico para a natureza e um espaço de convívio para as pessoas.",
     imageUrl: "https://placehold.co/400x300.png",
     imageAlt: "Rio com margens naturalizadas e vegetação",
     imageHint: "river restoration",
     ctaText: "Saiba Mais",
     ctaHref: "/pillars/paratibe-river",
     viabilityTitle: "Viabilidade Sustentável",
-    viabilityDetails: "Replantio de mata ciliar (ONGs, PSA), revitalização de várzeas para lazer e educação (secretarias, parcerias) e captação de água de chuva com biofiltros (governo, universidades). Promove retorno ambiental e social."
+    viabilityDetails: "Replantio com ONGs (PSA), revitalização de várzeas com apoio público/privado, e biofiltros com suporte técnico de universidades/governo. Beneficia o meio ambiente e a comunidade."
   },
   {
     icon: Zap,
     title: "Democratização da Energia Solar",
-    description: "Implementamos miniusinas solares comunitárias e educação em eficiência energética, garantindo acesso justo, reduzindo custos e combatendo a pobreza energética.",
+    description: "Levamos energia solar limpa e acessível às comunidades, combatendo a pobreza energética, reduzindo custos e capacitando moradores para um futuro autônomo.",
     imageUrl: "https://placehold.co/400x300.png",
     imageAlt: "Painéis solares instalados em telhados comunitários",
     imageHint: "solar panels community",
     ctaText: "Saiba Mais",
     ctaHref: "/pillars/clean-energy",
     viabilityTitle: "Viabilidade Sustentável",
-    viabilityDetails: "Miniusinas solares (editais, fundos), educação em eficiência energética (ANEEL, universidades) e cooperativas locais. Estimula empregos verdes, autonomia e justiça energética."
+    viabilityDetails: "Miniusinas via editais e fundos, educação energética (ANEEL/universidades) e fomento a cooperativas locais, gerando empregos verdes e autonomia."
   },
 ];
 
@@ -50,7 +50,7 @@ export default function PillarsSection() {
             Sinergia para um Futuro Sustentável
           </h2>
           <p className="font-body text-lg text-foreground/80 max-w-3xl mx-auto">
-            Os três eixos do EstruturaVerde, cocriados com a comunidade, atuam em poderosa sinergia. Soluções para ilhas de calor, como mais áreas verdes, auxiliam na revitalização do Rio Paratibe. Ambas as frentes são fortalecidas pela energia solar comunitária, que promove justiça social e energética. Juntos, impulsionam uma transformação socioambiental completa. Explore cada pilar para ver os detalhes dessa abordagem integrada.
+            Nossos três pilares, cocriados com a comunidade, não são independentes: eles se fortalecem mutuamente. Mais verde e um rio revitalizado melhoram o clima local e a qualidade de vida, enquanto a energia solar acessível traz justiça social e econômica. Juntos, esses eixos impulsionam uma transformação completa e sustentável em Paulista. Mergulhe em cada um para entender essa visão integrada.
           </p>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -64,3 +64,4 @@ export default function PillarsSection() {
     </section>
   );
 }
+
