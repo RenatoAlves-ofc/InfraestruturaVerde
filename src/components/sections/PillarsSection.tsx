@@ -6,38 +6,38 @@ const pillarsData = [
   {
     icon: Trees,
     title: "Combate às Ilhas de Calor",
-    description: "Diagnóstico: Maranguape I apresenta urbanização desordenada, ausência de áreas verdes e predomínio de superfícies impermeáveis (asfalto, concreto), gerando ilhas de calor. Sintomas incluem aumento da temperatura, sensação térmica elevada e mais consumo de energia. Problemática: Agrava saúde pública, causa desigualdade climática, pressiona infraestrutura e há perda de biodiversidade.",
+    description: "Maranguape I sofre com superaquecimento devido à urbanização densa e falta de verde. Propomos arborização, telhados verdes e pavimentos permeáveis para resfriar o bairro, melhorar a qualidade do ar e aumentar o bem-estar comunitário.",
     imageUrl: "https://placehold.co/400x300.png",
-    imageAlt: "Árvores em área urbana",
+    imageAlt: "Árvores em área urbana amenizando o calor",
     imageHint: "urban greening",
     ctaText: "Saiba Mais",
     ctaHref: "/pillars/heat-islands",
     viabilityTitle: "Viabilidade Sustentável",
-    viabilityDetails: "Viabilidade alcançada com soluções de baixo custo e alto impacto como arborização participativa (mudas de viveiros públicos/ONGs), pintura refletiva comunitária (doações, mutirões) e jardins de chuva. O retorno inclui economia de energia, valorização imobiliária e melhoria da saúde pública."
+    viabilityDetails: "Soluções de baixo custo e alto impacto como arborização participativa (viveiros públicos/ONGs), pintura refletiva (doações, mutirões) e jardins de chuva. Retorno inclui economia de energia e melhoria da saúde."
   },
   {
     icon: Waves,
     title: "Naturalização do Rio Paratibe",
-    description: "Diagnóstico: O rio corta áreas urbanas com ocupação desordenada e despejo de resíduos. Apresenta águas poluídas e margens canalizadas ou assoreadas. Problemática: Canalização excessiva causa erosão, falta de mata ciliar gera poluição e ocupações irregulares aumentam riscos.",
+    description: "O Rio Paratibe enfrenta degradação pela poluição e canalização. Buscamos revitalizá-lo com mata ciliar, descanalização parcial e criação de parques lineares, transformando-o em um corredor ecológico e espaço de convívio.",
     imageUrl: "https://placehold.co/400x300.png",
-    imageAlt: "Rio sendo naturalizado",
+    imageAlt: "Rio com margens naturalizadas e vegetação",
     imageHint: "river restoration",
     ctaText: "Saiba Mais",
     ctaHref: "/pillars/paratibe-river",
     viabilityTitle: "Viabilidade Sustentável",
-    viabilityDetails: "Sustentabilidade via replantio de mata ciliar (viveiros, ONGs), revitalização de várzeas para lazer e educação (secretarias, parcerias locais) e captação de água da chuva com biofiltros (programas governamentais, universidades). Promove retorno ambiental e social engajando a comunidade."
+    viabilityDetails: "Replantio de mata ciliar (ONGs, PSA), revitalização de várzeas para lazer (secretarias, parcerias) e captação de água de chuva com biofiltros (governo, universidades). Promove retorno ambiental e social."
   },
   {
     icon: Zap,
     title: "Democratização da Energia Solar",
-    description: "Diagnóstico: Pobreza energética afeta famílias, potencial solar é subutilizado e há baixo acesso à tecnologia. Problemática: Injustiça energética, onde o acesso à energia limpa não é democrático, afetando desproporcionalmente comunidades de baixa renda.",
+    description: "Muitas famílias enfrentam pobreza energética e acesso limitado a tecnologias limpas. Implementaremos miniusinas solares comunitárias e programas de educação em eficiência para garantir acesso justo e reduzir custos.",
     imageUrl: "https://placehold.co/400x300.png",
-    imageAlt: "Painéis solares em telhados",
-    imageHint: "solar panels infographic",
+    imageAlt: "Painéis solares instalados em telhados comunitários",
+    imageHint: "solar panels community",
     ctaText: "Saiba Mais",
     ctaHref: "/pillars/clean-energy",
     viabilityTitle: "Viabilidade Sustentável",
-    viabilityDetails: "Foco no retorno direto à comunidade com miniusinas solares (editais, fundos socioambientais), educação para eficiência energética (programas ANEEL, universidades) e cooperativas locais. Estimula empregos verdes e justiça energética."
+    viabilityDetails: "Miniusinas solares (editais, fundos), educação em eficiência energética (ANEEL, universidades) e cooperativas locais. Estimula empregos verdes, autonomia e justiça energética."
   },
 ];
 
@@ -50,7 +50,7 @@ export default function PillarsSection() {
             Sinergia para um Futuro Sustentável
           </h2>
           <p className="font-body text-lg text-foreground/80 max-w-3xl mx-auto">
-            Nossos três eixos principais de atuação, construídos em colaboração com a comunidade, não são isolados; eles se interconectam para criar um impacto sinérgico e abrangente. O combate às ilhas de calor melhora a qualidade do ar e do solo, beneficiando a naturalização do Rio Paratibe, e ambos fortalecem a resiliência ambiental. Paralelamente, a democratização da energia solar promove justiça social e energética. Explore cada eixo abaixo para ver os detalhes dessa transformação integrada.
+            Os três eixos do EstruturaVerde, cocriados com a comunidade, atuam em sinergia. Juntos, combatem ilhas de calor, revitalizam o Rio Paratibe e promovem energia justa, impulsionando uma transformação socioambiental abrangente. Explore cada pilar para descobrir como essa transformação integrada acontece.
           </p>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -64,3 +64,4 @@ export default function PillarsSection() {
     </section>
   );
 }
+
