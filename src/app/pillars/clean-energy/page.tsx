@@ -36,7 +36,7 @@ const chartData = viabilityData.map(item => ({
 const chartConfig = {
   custo: {
     label: "Custo Estimado (R$)",
-    color: "hsl(var(--chart-3))", 
+    color: "rgb(153, 204, 153)", // Softer Green (similar to --chart-5)
   },
 } satisfies ChartConfig;
 
@@ -206,3 +206,4 @@ export default function CleanEnergyPage() {
     </>
   );
 }
+

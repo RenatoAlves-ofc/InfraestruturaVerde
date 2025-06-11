@@ -36,7 +36,7 @@ const chartData = viabilityData.map(item => ({
 const chartConfig = {
   custo: {
     label: "Custo Estimado (R$)",
-    color: "hsl(var(--chart-2))",
+    color: "rgb(240, 135, 0)", // Yellow-Orange from PRD
   },
 } satisfies ChartConfig;
 
@@ -204,3 +204,4 @@ export default function ParatibeRiverPage() {
     </>
   );
 }
+

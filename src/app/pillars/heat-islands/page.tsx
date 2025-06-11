@@ -36,7 +36,7 @@ const chartData = viabilityData.map(item => ({
 const chartConfig = {
   custo: {
     label: "Custo Estimado (R$)",
-    color: "hsl(var(--chart-1))",
+    color: "rgb(52, 124, 63)", // Forest Green from PRD
   },
 } satisfies ChartConfig;
 
@@ -203,3 +203,4 @@ export default function HeatIslandsPage() {
     </>
   );
 }
+
