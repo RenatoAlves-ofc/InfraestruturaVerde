@@ -91,14 +91,29 @@ export default function AboutSection() {
             </div>
           </div>
 
-          <div className="sticky top-24 animate-fade-in" style={{ animationDelay: '0.2s' }}>
-            <div className="mt-4 p-4 bg-secondary text-secondary-foreground rounded-lg shadow-md">
-              <h4 className="font-headline text-lg font-semibold text-primary mb-2 flex items-center"><MapPin size={20} className="mr-2" />Foco da Atuação:</h4>
-              <ul className="font-body text-sm space-y-1">
-                <li>Comunidade de Maranguape I</li>
-                <li>Região do Janga</li>
-                <li>Bacia do Rio Paratibe</li>
-              </ul>
+          <div className="space-y-8">
+            <div 
+              className="animate-fade-in rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 ease-in-out" 
+              style={{ animationDelay: '0.2s' }}
+            >
+              <Image
+                src="https://i.ibb.co/zhpXdc7L/Engajamento-comunit-rio-em-Maranguape-I-1.jpg"
+                alt="Discussão de planejamento com a comunidade em Maranguape I"
+                width={800}
+                height={550}
+                className="object-cover w-full"
+                data-ai-hint="community meeting discussion"
+              />
+            </div>
+            <div className="sticky top-24 animate-fade-in" style={{ animationDelay: '0.3s' }}>
+              <div className="p-4 bg-secondary text-secondary-foreground rounded-lg shadow-md">
+                <h4 className="font-headline text-lg font-semibold text-primary mb-2 flex items-center"><MapPin size={20} className="mr-2" />Foco da Atuação:</h4>
+                <ul className="font-body text-sm space-y-1">
+                  <li>Comunidade de Maranguape I</li>
+                  <li>Região do Janga</li>
+                  <li>Bacia do Rio Paratibe</li>
+                </ul>
+              </div>
             </div>
           </div>
         </div>
@@ -107,7 +122,7 @@ export default function AboutSection() {
             <h3 className="font-headline text-3xl font-semibold text-primary mb-8">Galeria de Imagens de Campo</h3>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 {[
-                  { src: "https://i.ibb.co/zhpXdc7L/Engajamento-comunit-rio-em-Maranguape-I-1.jpg", alt: "Membros da comunidade e equipe do projeto InfraestruturaVerde discutindo planos em Maranguape I", hint: "community planning", caption: "Engajamento comunitário em Maranguape I" },
+                  { src: "https://i.ibb.co/q3pJK3Vk/Engajamento-comunit-rio-em-Maranguape-I.jpg", alt: "Membros da comunidade e equipe do projeto InfraestruturaVerde discutindo planos em Maranguape I", hint: "community planning", caption: "Engajamento comunitário em Maranguape I" },
                   { src: "https://i.ibb.co/F4xLm72g/Planejamento-de-arboriza-o-local.jpg", alt: "Mapeamento de área para arborização em Maranguape I, com foco em criar corredores verdes.", hint: "urban planning", caption: "Planejamento de arborização local" },
                   { src: "https://i.ibb.co/CKy8mSsV/Rio-Paratibe-diagn-stico-inicial.jpg", alt: "Margens do Rio Paratibe antes da intervenção do projeto, evidenciando a necessidade de naturalização.", hint: "river bank", caption: "Rio Paratibe: diagnóstico inicial" },
                   { src: "https://i.ibb.co/21Ph8cQ6/Potencial-para-energia-solar-e-hortas.jpg", alt: "Telhado de escola local com potencial para instalação de painéis solares e horta comunitária.", hint: "school rooftop", caption: "Potencial para energia solar e hortas" }
