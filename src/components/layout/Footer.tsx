@@ -20,7 +20,7 @@ export default function Footer() {
         <div>
           <Link href="/" className="flex items-center space-x-2 mb-4">
             <Leaf className="h-8 w-8 text-primary" />
-            <span className="font-headline text-2xl font-bold text-primary">VerdeConectar</span>
+            <span className="font-headline text-2xl font-bold text-primary">InfraestruturaVerde</span>
           </Link>
           <p className="text-sm font-body">Cuidar do presente é regenerar o futuro.</p>
           <div className="mt-3 space-y-1">
@@ -46,7 +46,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="mt-8 border-t border-border pt-8 text-center text-sm font-body">
-        <p>&copy; {new Date().getFullYear()} VerdeConectar. Todos os direitos reservados.</p>
+        <p>&copy; {new Date().getFullYear()} InfraestruturaVerde. Todos os direitos reservados.</p>
       </div>
     </footer>
   );

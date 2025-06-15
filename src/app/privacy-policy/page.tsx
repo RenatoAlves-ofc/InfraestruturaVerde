@@ -10,7 +10,7 @@ export default function PrivacyPolicyPage() {
         <div className="space-y-8 font-body text-foreground/80 max-w-3xl mx-auto">
 
           <section>
-            <p>Bem-vindo à Política de Privacidade do VerdeConectar.</p>
+            <p>Bem-vindo à Política de Privacidade do InfraestruturaVerde.</p>
             <p className="mt-2">Esta página informa sobre nossas políticas relativas à coleta, uso e divulgação de dados pessoais quando você usa nosso Serviço e as escolhas que você associou a esses dados.</p>
           </section>
           
@@ -41,7 +41,7 @@ export default function PrivacyPolicyPage() {
 
           <section>
             <h2 className="font-headline text-2xl lg:text-3xl text-primary mb-4">Uso de Dados</h2>
-            <p>O VerdeConectar usa os dados coletados para diversos fins:</p>
+            <p>O InfraestruturaVerde usa os dados coletados para diversos fins:</p>
             <ul className="list-disc list-inside ml-4 space-y-1 mt-2">
               <li>Para fornecer e manter nosso Serviço</li>
               <li>Para notificá-lo sobre alterações em nosso Serviço</li>

@@ -70,7 +70,7 @@ export default function Header() {
       <div className="container px-6 sm:px-8 flex h-16 max-w-screen-2xl items-center justify-between">
         <Link href="/" className="flex items-center space-x-3" onClick={() => setIsMobileMenuOpen(false)}>
           <Leaf className="h-8 w-8 text-primary" />
-          <span className="font-headline text-2xl font-bold text-primary">VerdeConectar</span>
+          <span className="font-headline text-2xl font-bold text-primary">InfraestruturaVerde</span>
         </Link>
         
         <nav className="hidden md:flex items-center space-x-4 text-sm">
@@ -89,7 +89,7 @@ export default function Header() {
               <div className="flex justify-between items-center mb-6">
                 <Link href="/" className="flex items-center space-x-2" onClick={() => setIsMobileMenuOpen(false)}>
                   <Leaf className="h-7 w-7 text-primary" />
-                  <span className="font-headline text-xl font-bold text-primary">VerdeConectar</span>
+                  <span className="font-headline text-xl font-bold text-primary">InfraestruturaVerde</span>
                 </Link>
                 <SheetClose asChild>
                    <Button variant="ghost" size="icon">

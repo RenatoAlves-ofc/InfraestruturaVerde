@@ -3,8 +3,8 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'VerdeConectar',
-  description: 'VerdeConectar: Combater ilhas de calor, revitalizar rios e promover energia limpa em Paulista/PE.',
+  title: 'InfraestruturaVerde',
+  description: 'InfraestruturaVerde: Combater ilhas de calor, revitalizar rios e promover energia limpa em Paulista/PE.',
 };
 
 export default function RootLayout({

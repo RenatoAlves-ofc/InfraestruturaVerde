@@ -9,10 +9,10 @@ export default function AboutSection() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-12 lg:mb-16">
           <h2 className="font-headline text-4xl md:text-5xl font-bold text-primary mb-4">
-            Sobre o Projeto VerdeConectar
+            Sobre o Projeto InfraestruturaVerde
           </h2>
           <p className="font-body text-base md:text-lg text-foreground/80 max-w-3xl mx-auto mb-3">
-            O VerdeConectar é uma iniciativa transformadora focada na sustentabilidade urbana e bem-estar comunitário em Paulista/PE.
+            O InfraestruturaVerde é uma iniciativa transformadora focada na sustentabilidade urbana e bem-estar comunitário em Paulista/PE.
           </p>
           <div className="max-w-2xl mx-auto text-left bg-secondary/30 p-4 rounded-lg shadow-sm border border-primary/20">
             <h3 className="font-headline text-lg text-primary mb-2 flex items-center"><AlertTriangle size={20} className="mr-2 text-accent" />Desafios Urgentes que Enfrentamos:</h3>
@@ -65,7 +65,7 @@ export default function AboutSection() {
                   </li>
                 </ul>
                 <p className="mt-4">
-                  As causas incluem a falta de planejamento urbano integrado, ausência de vegetação que agrava o calor, manejo inadequado dos recursos hídricos e políticas energéticas que não priorizam a equidade. O VerdeConectar surge como uma resposta integrada e comunitária a essas questões.
+                  As causas incluem a falta de planejamento urbano integrado, ausência de vegetação que agrava o calor, manejo inadequado dos recursos hídricos e políticas energéticas que não priorizam a equidade. O InfraestruturaVerde surge como uma resposta integrada e comunitária a essas questões.
                 </p>
               </CardContent>
             </Card>
@@ -116,7 +116,7 @@ export default function AboutSection() {
             <h3 className="font-headline text-3xl font-semibold text-primary mb-8">Galeria de Imagens de Campo</h3>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 {[
-                  { src: "https://i.ibb.co/q3pJK3Vk/Engajamento-comunit-rio-em-Maranguape-I.jpg", alt: "Discussão comunitária sobre o projeto VerdeConectar em Maranguape I.", hint: "community meeting", caption: "Engajamento comunitário em Maranguape I" },
+                  { src: "https://i.ibb.co/q3pJK3Vk/Engajamento-comunit-rio-em-Maranguape-I.jpg", alt: "Discussão comunitária sobre o projeto InfraestruturaVerde em Maranguape I.", hint: "community meeting", caption: "Engajamento comunitário em Maranguape I" },
                   { src: "https://i.ibb.co/F4xLm72g/Planejamento-de-arboriza-o-local.jpg", alt: "Mapeamento de área para arborização em Maranguape I, com foco em criar corredores verdes.", hint: "urban planning", caption: "Planejamento de arborização local" },
                   { src: "https://i.ibb.co/CKy8mSsV/Rio-Paratibe-diagn-stico-inicial.jpg", alt: "Margens do Rio Paratibe antes da intervenção do projeto, evidenciando a necessidade de naturalização.", hint: "river bank", caption: "Rio Paratibe: diagnóstico inicial" },
                   { src: "https://i.ibb.co/21Ph8cQ6/Potencial-para-energia-solar-e-hortas.jpg", alt: "Telhado de escola local com potencial para instalação de painéis solares e horta comunitária.", hint: "school rooftop", caption: "Potencial para energia solar e hortas" }
