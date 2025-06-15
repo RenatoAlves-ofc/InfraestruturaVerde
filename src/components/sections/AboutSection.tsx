@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import Link from 'next/link';
 import { MapPin, Target, Eye, AlertTriangle, Map, Users, Leaf, Sun, Droplet, ZapOff } from 'lucide-react';
@@ -29,7 +30,7 @@ export default function AboutSection() {
 
         <div className="grid md:grid-cols-2 gap-10 lg:gap-16 items-start">
           <div className="space-y-8 animate-fade-in">
-            <Card className="shadow-lg">
+            <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300">
               <CardHeader>
                 <CardTitle className="font-headline text-2xl text-primary flex items-center"><Map size={24} className="mr-3 text-primary/80" />Entendendo o Cenário Local</CardTitle>
               </CardHeader>
@@ -71,7 +72,7 @@ export default function AboutSection() {
             </Card>
 
             <div className="grid sm:grid-cols-2 gap-6">
-              <Card className="shadow-md">
+              <Card className="shadow-md hover:shadow-lg transition-shadow duration-300">
                 <CardHeader>
                   <CardTitle className="font-headline text-xl text-primary flex items-center"><Target size={22} className="mr-2 text-primary/80" />Nossa Missão</CardTitle>
                 </CardHeader>
@@ -79,7 +80,7 @@ export default function AboutSection() {
                   <p>Promover a resiliência ambiental e social através da arborização, naturalização de corpos hídricos e democratização da energia limpa, combatendo as ilhas de calor e a pobreza energética.</p>
                 </CardContent>
               </Card>
-              <Card className="shadow-md">
+              <Card className="shadow-md hover:shadow-lg transition-shadow duration-300">
                 <CardHeader>
                   <CardTitle className="font-headline text-xl text-primary flex items-center"><Eye size={22} className="mr-2 text-primary/80" />Nossa Visão</CardTitle>
                 </CardHeader>
@@ -91,7 +92,17 @@ export default function AboutSection() {
           </div>
 
           <div className="sticky top-24 animate-fade-in" style={{ animationDelay: '0.2s' }}>
-            <div className="rounded-lg overflow-hidden shadow-xl">
+            <div className="rounded-lg overflow-hidden shadow-xl mb-6 transform transition-all duration-300 hover:scale-105 hover:shadow-2xl">
+              <Image
+                src="https://i.ibb.co/zhpXdc7L/Engajamento-comunit-rio-em-Maranguape-I-1.jpg"
+                alt="Membros da comunidade e equipe do projeto InfraestruturaVerde discutindo planos em Maranguape I"
+                width={800}
+                height={500}
+                className="w-full h-auto object-cover"
+                data-ai-hint="community planning"
+              />
+            </div>
+            <div className="rounded-lg overflow-hidden shadow-xl transform transition-all duration-300 hover:scale-105 hover:shadow-2xl">
               <Image
                 src="https://placehold.co/800x550.png" 
                 alt="Mapa da área de atuação do projeto em Paulista/PE, destacando Maranguape I, Janga e Rio Paratibe"
