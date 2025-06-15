@@ -92,26 +92,6 @@ export default function AboutSection() {
           </div>
 
           <div className="sticky top-24 animate-fade-in" style={{ animationDelay: '0.2s' }}>
-            <div className="rounded-lg overflow-hidden shadow-xl mb-6 transform transition-all duration-300 hover:scale-105 hover:shadow-2xl">
-              <Image
-                src="https://i.ibb.co/zhpXdc7L/Engajamento-comunit-rio-em-Maranguape-I-1.jpg"
-                alt="Membros da comunidade e equipe do projeto InfraestruturaVerde discutindo planos em Maranguape I"
-                width={800}
-                height={500}
-                className="w-full h-auto object-cover"
-                data-ai-hint="community planning"
-              />
-            </div>
-            <div className="rounded-lg overflow-hidden shadow-xl transform transition-all duration-300 hover:scale-105 hover:shadow-2xl">
-              <Image
-                src="https://placehold.co/800x550.png" 
-                alt="Mapa da área de atuação do projeto em Paulista/PE, destacando Maranguape I, Janga e Rio Paratibe"
-                width={800}
-                height={550}
-                className="w-full h-auto object-cover"
-                data-ai-hint="map region Paulista"
-              />
-            </div>
             <div className="mt-4 p-4 bg-secondary text-secondary-foreground rounded-lg shadow-md">
               <h4 className="font-headline text-lg font-semibold text-primary mb-2 flex items-center"><MapPin size={20} className="mr-2" />Foco da Atuação:</h4>
               <ul className="font-body text-sm space-y-1">
@@ -127,7 +107,7 @@ export default function AboutSection() {
             <h3 className="font-headline text-3xl font-semibold text-primary mb-8">Galeria de Imagens de Campo</h3>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 {[
-                  { src: "https://i.ibb.co/q3pJK3Vk/Engajamento-comunit-rio-em-Maranguape-I.jpg", alt: "Discussão comunitária sobre o projeto InfraestruturaVerde em Maranguape I.", hint: "community meeting", caption: "Engajamento comunitário em Maranguape I" },
+                  { src: "https://i.ibb.co/zhpXdc7L/Engajamento-comunit-rio-em-Maranguape-I-1.jpg", alt: "Membros da comunidade e equipe do projeto InfraestruturaVerde discutindo planos em Maranguape I", hint: "community planning", caption: "Engajamento comunitário em Maranguape I" },
                   { src: "https://i.ibb.co/F4xLm72g/Planejamento-de-arboriza-o-local.jpg", alt: "Mapeamento de área para arborização em Maranguape I, com foco em criar corredores verdes.", hint: "urban planning", caption: "Planejamento de arborização local" },
                   { src: "https://i.ibb.co/CKy8mSsV/Rio-Paratibe-diagn-stico-inicial.jpg", alt: "Margens do Rio Paratibe antes da intervenção do projeto, evidenciando a necessidade de naturalização.", hint: "river bank", caption: "Rio Paratibe: diagnóstico inicial" },
                   { src: "https://i.ibb.co/21Ph8cQ6/Potencial-para-energia-solar-e-hortas.jpg", alt: "Telhado de escola local com potencial para instalação de painéis solares e horta comunitária.", hint: "school rooftop", caption: "Potencial para energia solar e hortas" }
