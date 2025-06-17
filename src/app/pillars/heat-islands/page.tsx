@@ -1,3 +1,4 @@
+
 'use client';
 
 import Header from '@/components/layout/Header';
@@ -21,7 +22,7 @@ const parseCost = (costText: string): number => {
         const range = numPart.split(/-|–|a/);
         value = parseFloat(range[range.length - 1]) * 1000;
     } else {
-        const range = numPart.split(/-|–|a/);
+        const range = cleanedText.split(/-|–|a/);
         value = parseFloat(range[range.length - 1]);
     }
     return isNaN(value) ? 0 : value;
@@ -202,3 +203,4 @@ export default function HeatIslandsPage() {
     </>
   );
 }
+
