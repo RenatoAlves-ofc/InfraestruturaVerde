@@ -46,7 +46,7 @@ export default function PillarCard({
             layout="fill"
             objectFit="cover"
             data-ai-hint={imageHint}
-            className="transform transition-transform duration-300 ease-in-out group-hover:scale-110"
+            className="transform transition-transform duration-500 ease-in-out group-hover:scale-110"
           />
         </div>
       </CardHeader>

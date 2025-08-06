@@ -92,6 +92,14 @@ export default {
           '0%': { opacity: '0', transform: 'translateY(10px)' },
           '100%': { opacity: '1', transform: 'translateY(0)' },
         },
+        'ken-burns': {
+          '0%': {
+            transform: 'scale(1.05) translate(2%, -1%)',
+          },
+          '100%': {
+            transform: 'scale(1.15) translate(-2%, 1%)',
+          },
+        },
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
@@ -99,6 +107,7 @@ export default {
         'fade-in': 'fadeIn 0.5s ease-out forwards',
         'pulse-primary-shadow': 'pulse-primary-shadow 1.5s infinite',
         'pulse-accent-shadow': 'pulse-accent-shadow 1.5s infinite',
+        'ken-burns': 'ken-burns 20s ease-in-out infinite alternate',
       },
     },
   },
