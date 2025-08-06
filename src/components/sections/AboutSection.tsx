@@ -120,26 +120,26 @@ export default function AboutSection() {
         
         <div className="mt-16 lg:mt-24 text-center">
             <h3 className="font-headline text-3xl font-semibold text-primary mb-8">Galeria de Imagens de Campo</h3>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
                 {[
                   { src: "https://i.ibb.co/q3pJK3Vk/Engajamento-comunit-rio-em-Maranguape-I.jpg", alt: "Membros da comunidade e equipe do projeto InfraestruturaVerde discutindo planos em Maranguape I", hint: "community planning", caption: "Engajamento comunitário em Maranguape I" },
                   { src: "https://i.ibb.co/F4xLm72g/Planejamento-de-arboriza-o-local.jpg", alt: "Mapeamento de área para arborização em Maranguape I, com foco em criar corredores verdes.", hint: "urban planning", caption: "Planejamento de arborização local" },
                   { src: "https://i.ibb.co/CKy8mSsV/Rio-Paratibe-diagn-stico-inicial.jpg", alt: "Margens do Rio Paratibe antes da intervenção do projeto, evidenciando a necessidade de naturalização.", hint: "river bank", caption: "Rio Paratibe: diagnóstico inicial" },
                   { src: "https://i.ibb.co/21Ph8cQ6/Potencial-para-energia-solar-e-hortas.jpg", alt: "Telhado de escola local com potencial para instalação de painéis solares e horta comunitária.", hint: "school rooftop", caption: "Potencial para energia solar e hortas" }
                 ].map((img, i) => (
-                    <div key={i} className="rounded-lg overflow-hidden shadow-md aspect-square animate-fade-in group relative transition-all duration-300 ease-in-out hover:shadow-2xl hover:scale-[1.03]" style={{ animationDelay: `${i * 0.1 + 0.3}s` }}>
-                        <Image 
-                            src={img.src}
-                            alt={img.alt}
-                            width={400}
-                            height={400}
-                            className="w-full h-full object-cover transform transition-transform duration-300 group-hover:scale-110"
-                            data-ai-hint={img.hint}
-                        />
-                        <div className="absolute bottom-0 left-0 right-0 bg-black/60 text-white p-2 text-xs opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                            {img.caption}
+                    <figure key={i} className="animate-fade-in group" style={{ animationDelay: `${i * 0.1 + 0.3}s` }}>
+                        <div className="rounded-lg overflow-hidden shadow-md aspect-square transition-all duration-300 ease-in-out group-hover:shadow-2xl group-hover:scale-[1.03]">
+                          <Image 
+                              src={img.src}
+                              alt={img.alt}
+                              width={400}
+                              height={400}
+                              className="w-full h-full object-cover transform transition-transform duration-300 group-hover:scale-110"
+                              data-ai-hint={img.hint}
+                          />
                         </div>
-                    </div>
+                        <figcaption className="text-xs text-foreground/70 mt-2 font-body">{img.caption}</figcaption>
+                    </figure>
                 ))}
             </div>
         </div>
